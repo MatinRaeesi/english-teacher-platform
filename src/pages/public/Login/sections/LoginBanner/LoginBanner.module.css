@@ -1,0 +1,69 @@
+.loginBanner{
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(135deg,#4c1d95,#2e1065,#0f172a);
+    padding:70px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.bannerGlow{
+    position:absolute;
+    width:450px;
+    height:450px;
+    background:#8b5cf6;
+    opacity:.25;
+    filter:blur(140px);
+    border-radius:50%;
+}
+
+.bannerContent{
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+.bannerBadge{
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:999px;
+    background:rgba(255,255,255,.08);
+    color:#ddd6fe;
+    margin-bottom:22px;
+}
+
+.bannerTitle{
+    color:#fff;
+    font-size:2.8rem;
+    line-height:1.4;
+    margin-bottom:20px;
+}
+
+.bannerTitle span{
+    display:block;
+    color:#c4b5fd;
+}
+
+.bannerDescription{
+    color:#d1d5db;
+    line-height:2;
+    max-width:500px;
+    margin:0 auto 40px;
+}
+
+.bannerImage{
+    width:100%;
+    max-width:420px;
+    border-radius:24px;
+    border:1px solid rgba(255,255,255,.1);
+    object-fit:cover;
+}
+
+@media(max-width:992px){
+
+.loginBanner{
+display:none;
+}
+
+}

@@ -1,0 +1,316 @@
+/* =========================
+   Teacher Section
+========================= */
+
+.teacherSection {
+  position: relative;
+
+  padding: 140px 0;
+}
+
+.teacherContainer {
+  width: 92%;
+
+  max-width: 1400px;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 90px;
+
+  align-items: center;
+}
+
+/* Image Side */
+
+.teacherImageWrapper {
+  position: relative;
+}
+
+.teacherImageCard {
+  position: relative;
+
+  border-radius: 42px;
+
+  overflow: hidden;
+
+  padding: 14px;
+
+  background: white;
+
+  box-shadow: 0 20px 80px var(--primary);
+}
+
+.teacherImage {
+  width: 100%;
+
+  height: 720px;
+
+  object-fit: cover;
+
+  border-radius: 32px;
+}
+
+/* Floating Cards */
+
+.teacherFloatingCardOne,
+.teacherFloatingCardTwo {
+  position: absolute;
+
+  z-index: 3;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+
+  padding: 20px 24px;
+
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.4);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  box-shadow: 0 12px 40px rgba(76, 29, 149, 0.1);
+}
+
+.teacherFloatingCardOne {
+  top: 40px;
+
+  left: -40px;
+}
+
+.teacherFloatingCardTwo {
+  bottom: 40px;
+
+  right: -40px;
+}
+
+.teacherFloatingCardOne svg,
+.teacherFloatingCardTwo svg {
+  font-size: 28px;
+
+  color: var(--purple);
+}
+
+.teacherFloatingCardOne strong,
+.teacherFloatingCardTwo strong {
+  display: block;
+
+  font-size: 20px;
+
+  color: var(--navy);
+}
+
+.teacherFloatingCardOne span,
+.teacherFloatingCardTwo span {
+  color: var(--text);
+
+  font-size: 14px;
+}
+
+/* Content */
+
+.teacherContent {
+  position: relative;
+}
+
+.teacherBadge {
+  display: inline-flex;
+
+  padding: 10px 18px;
+
+  border-radius: 999px;
+
+  background: var(--primary);
+
+  border: 1px solid rgba(109, 40, 217, 0.15);
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+.teacherTitle {
+  margin-top: 28px;
+
+  font-size: 56px;
+
+  line-height: 1.3;
+
+  font-weight: 900;
+
+  color: var(--text);
+}
+
+.teacherTitle span {
+  display: block;
+
+  margin-top: 8px;
+
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+.teacherDescription {
+  margin-top: 30px;
+
+  color: var(--gray);
+
+  font-size: 17px;
+
+  line-height: 2.2;
+}
+
+/* Stats */
+
+.teacherStats {
+  display: flex;
+
+  gap: 20px;
+
+  margin-top: 40px;
+}
+
+.teacherStatBox {
+  flex: 1;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+
+  padding: 22px;
+
+  border-radius: 24px;
+
+  background: var(--background);
+
+  border: 1px solid rgba(226, 232, 240, 0.8);
+
+  box-shadow: 0 10px 30px rgba(76, 29, 149, 0.05);
+}
+
+.teacherStatBox svg {
+  font-size: 28px;
+
+  color: var(--purple);
+}
+
+.teacherStatBox strong {
+  display: block;
+
+  font-size: 24px;
+
+  color: var(--navy);
+}
+
+.teacherStatBox span {
+  color: var(--text-gray);
+
+  font-size: 14px;
+}
+
+/* Buttons */
+
+.teacherButtons {
+  margin-top: 42px;
+}
+
+/* =========================
+   Teacher Responsive
+========================= */
+
+@media (max-width: 1200px) {
+  .teacherTitle {
+    font-size: 46px;
+  }
+}
+
+@media (max-width: 992px) {
+  .teacherContainer {
+    grid-template-columns: 1fr;
+
+    gap: 70px;
+  }
+
+  .teacherContent {
+    text-align: center;
+  }
+
+  .teacherStats {
+    justify-content: center;
+  }
+
+  .teacherButtons {
+    display: flex;
+
+    justify-content: center;
+  }
+
+  .teacherImage {
+    height: 580px;
+  }
+
+  .teacherFloatingCardOne {
+    left: 10px;
+  }
+
+  .teacherFloatingCardTwo {
+    right: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .teacherTitle {
+    font-size: 38px;
+  }
+
+  .teacherStats {
+    flex-direction: column;
+  }
+
+  .teacherImage {
+    height: 460px;
+  }
+
+  .teacherFloatingCardOne,
+  .teacherFloatingCardTwo {
+    padding: 16px 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  .teacherSection {
+    padding: 100px 0;
+  }
+
+  .teacherTitle {
+    font-size: 32px;
+  }
+
+  .teacherDescription {
+    font-size: 15px;
+  }
+
+  .teacherImage {
+    height: 380px;
+  }
+
+  .teacherFloatingCardOne,
+  .teacherFloatingCardTwo {
+    transform: scale(0.9);
+  }
+}

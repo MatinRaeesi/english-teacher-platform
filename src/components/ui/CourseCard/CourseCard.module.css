@@ -1,0 +1,175 @@
+.courseCard {
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px var(--shadow-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeSlideIn 0.5s ease both;
+}
+
+.courseCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0px 32px var(--primary);
+}
+
+.imageWrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.courseImage {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.courseCard:hover .courseImage {
+  transform: scale(1.06);
+}
+
+.levelBadge {
+  position: absolute;
+  top: 14px;
+  inset-inline-end: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  animation: fadeSlideIn 0.6s ease both;
+}
+
+.levelBeginner {
+  color: #fff;
+  background: rgba(34, 197, 94, 0.6);
+}
+
+.levelIntermediate {
+  color: #fff;
+  background: rgba(245, 158, 11, 0.6);
+}
+
+.levelAdvanced {
+  color: #fff;
+  background: rgba(139, 92, 246, 0.6);
+}
+
+.levelDefault {
+  color: #fff;
+  background: rgba(79, 70, 229, 0.6);
+}
+
+.courseContent {
+  padding: 25px;
+}
+
+.courseContent h3 {
+  color: var(--text);
+  margin-bottom: 16px;
+  font-size: 1.15rem;
+}
+
+.courseInfo {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.courseInfo > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.infoDuration {
+  color: var(--primary);
+}
+
+.infoDuration svg {
+  color: var(--primary);
+}
+
+.infoSessions {
+  color: var(--purple);
+}
+
+.infoSessions svg {
+  color: var(--purple);
+}
+
+.courseInfo span {
+  color: var(--gray);
+}
+
+.resourcesSection {
+  border-top: 1px solid var(--border-color);
+  padding-top: 16px;
+}
+
+.resourcesLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.resourcesLabel svg {
+  color: var(--primary);
+}
+
+.resourcesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.resourceTag {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  color: var(--primary-dark);
+  background: rgba(79, 70, 229, 0.1);
+  border: 1px solid rgba(79, 70, 229, 0.18);
+  transition: transform 0.2s ease;
+  animation: fadeSlideIn 0.4s ease both;
+}
+
+.resourceTag:hover {
+  transform: translateY(-2px);
+}
+
+[data-theme="dark"] .resourceTag {
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.14);
+  border-color: rgba(139, 92, 246, 0.25);
+}
+
+.resourcesEmpty {
+  font-size: 0.8rem;
+  color: var(--gray);
+  font-style: italic;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

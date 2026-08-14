@@ -1,0 +1,15 @@
+.faqSection {
+  padding: 120px 8%;
+  background: var(--background);
+}
+
+.faqContainer {
+  max-width: 900px;
+  margin: auto;
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}

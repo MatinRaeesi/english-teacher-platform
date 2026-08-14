@@ -1,0 +1,42 @@
+export const teacherStudents = [
+  {
+    id: 1,
+    fullName: "علی محمدی",
+    email: "ali.mohammadi@example.com",
+    course: "Intermediate English",
+    progress: 68,
+    lastActive: "2026-07-18",
+  },
+  {
+    id: 2,
+    fullName: "زهرا کاظمی",
+    email: "zahra.kazemi@example.com",
+    course: "Advanced Conversation",
+    progress: 91,
+    lastActive: "2026-07-19",
+  },
+  {
+    id: 3,
+    fullName: "امیر حسینی",
+    email: "amir.hosseini@example.com",
+    course: "IELTS Prep",
+    progress: 45,
+    lastActive: "2026-07-15",
+  },
+  {
+    id: 4,
+    fullName: "مریم صادقی",
+    email: "maryam.sadeghi@example.com",
+    course: "Intermediate English",
+    progress: 77,
+    lastActive: "2026-07-17",
+  },
+  {
+    id: 5,
+    fullName: "رضا نوری",
+    email: "reza.nouri@example.com",
+    course: "Advanced Conversation",
+    progress: 30,
+    lastActive: "2026-07-10",
+  },
+];

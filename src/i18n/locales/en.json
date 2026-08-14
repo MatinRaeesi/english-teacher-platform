@@ -1,0 +1,284 @@
+{
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "resources": "Resources",
+    "about": "About the Teacher",
+    "contact": "Contact Us",
+    "loginButton": "Go to Panel",
+    "loginButtonM": "Login"
+  },
+  "home": {
+    "cta": {
+      "badge": "Start Your Learning Journey",
+      "titleLine1": "Ready to Learn",
+      "titleLine2": "English Professionally?",
+      "description": "Join a modern learning path today, with a personalized plan, direct access to your teacher, and professional resources to help you progress.",
+      "primaryButton": "Enroll in Courses",
+      "secondaryButton": "Contact a Teacher"
+    },
+    "hero": {
+      "badge": "Modern English Language Learning",
+      "titleLine1": "Learn Languages",
+      "titleLine2": "Beyond Ordinary Classrooms",
+      "description": "Learn English with modern methods, a personalized plan for every student, interactive practice, and direct connection with your teacher.",
+      "startButton": "Start Learning",
+      "coursesButton": "View Courses"
+    },
+    "features": {
+      "badge": "Learning Features",
+      "titleLine1": "Everything for",
+      "titleLine2": "Professional Learning",
+      "items": {
+        "chat": {
+          "title": "Direct Connection with Teacher",
+          "description": "Send messages, get feedback, and communicate quickly with your teacher in a dedicated panel."
+        },
+        "upload": {
+          "title": "Submit Files & Assignments",
+          "description": "Students can submit their own files, exercises, and projects."
+        },
+        "resources": {
+          "title": "Dedicated Learning Resources",
+          "description": "Full access to notes, files, and modern learning resources."
+        },
+        "progress": {
+          "title": "Personal Progress Path",
+          "description": "Every student has their own dedicated path and personal learning plan."
+        }
+      }
+    },
+    "teacher": {
+      "badge": "About the Teacher",
+      "titleLine1": "Teaching Language with",
+      "titleLine2": "Modern, Personalized Methods",
+      "description": "Our goal isn't just teaching language. We strive to give every student their own dedicated learning path.",
+      "activeStudents": "Active Students",
+      "yearsExperience": "8 Years",
+      "yearsExperienceLabel": "Teaching Experience",
+      "studentsStat": "Students",
+      "sessionsStat": "Sessions",
+      "coursesButton": "View Courses"
+    },
+    "testimonials": {
+      "badge": "Student Reviews",
+      "titleLine1": "Real Experience",
+      "titleLine2": "From Our Students",
+      "items": {
+        "sara": {
+          "text": "My learning experience truly changed. Direct communication with my teacher and a personal plan helped me progress much faster.",
+          "name": "Sara Mohammadi",
+          "role": "IELTS Student"
+        },
+        "amir": {
+          "text": "The platform feels incredibly professional. Exercises are consistent and feedback is fast and accurate.",
+          "name": "Amir Hosseini",
+          "role": "Conversation Course"
+        },
+        "negin": {
+          "text": "For the first time, learning a language felt exciting to me. Everything is designed professionally and motivates you.",
+          "name": "Negin Rezaei",
+          "role": "General English"
+        }
+      }
+    }
+  },
+  "footer": {
+    "description": "Modern English language education with professional methods and a dedicated path for every student.",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contact Us",
+    "socials": "Social Media",
+    "phone": "0912 000 0000",
+    "email": "hello@example.com",
+    "copyright": "© 2026 All rights reserved",
+    "developer": "Web Developer -"
+  },
+  "contact": {
+    "hero": {
+      "badge": "Get in Touch",
+      "title": "Have a Question? We'd Love to Help",
+      "description": "The fastest way is to message us directly through one of the options below"
+    },
+    "quickContact": {
+      "title": "Quick Contact",
+      "noSocial": "No quick contact method is set up yet — please use the contact info alongside.",
+      "social": {
+        "instagram": {
+          "label": "Message on Instagram",
+          "hint": "Send us a DM, we reply fast"
+        },
+        "telegram": {
+          "label": "Message on Telegram",
+          "hint": "Start a chat on Telegram"
+        },
+        "whatsapp": {
+          "label": "Message on WhatsApp",
+          "hint": "The fastest way to reach us"
+        }
+      }
+    },
+    "info": {
+      "title": "Contact Information",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "workingHours": "Working Hours"
+    }
+  },
+  "about": {
+    "hero": {
+      "badge": "About the Teacher",
+      "titleLine1": "Teaching Language with",
+      "titleLine2": "Experience, Passion, and a Dedicated Plan",
+      "description": "We believe learning a language isn't just about memorizing words — it's about building the confidence to connect with the world."
+    },
+    "story": {
+      "badge": "My Story",
+      "titleLine1": "Teaching isn't just a",
+      "titleLine2": "job to me",
+      "paragraph1": "From the first day I started teaching, my goal was to make learning English an enjoyable, practical experience for students — not just memorizing textbooks.",
+      "paragraph2": "Today, using modern methods, personalized exercises, and direct communication with students, I try to help every person progress at their own pace.",
+      "features": {
+        "practical": "Practical Teaching",
+        "plan": "Dedicated Plan",
+        "support": "Ongoing Support"
+      }
+    },
+    "method": {
+      "title": "My Teaching Method",
+      "description": "Learn the language with a clear, principled path",
+      "items": {
+        "conversation": {
+          "title": "Conversation-Focused",
+          "text": "Classes are centered on real, practical language use."
+        },
+        "resources": {
+          "title": "Standard Resources",
+          "text": "Using credible resources for proper, structured learning."
+        },
+        "personalized": {
+          "title": "Personalized Path",
+          "text": "A learning plan tailored to your level and goals."
+        }
+      }
+    },
+    "stats": {
+      "items": {
+        "students": { "title": "Students" },
+        "experience": { "title": "Years of Experience" },
+        "courses": { "title": "Courses Held" },
+        "satisfaction": { "title": "Student Satisfaction" }
+      }
+    },
+    "timeline": {
+      "title": "My Professional Journey",
+      "items": {
+        "start": {
+          "year": "2018",
+          "title": "Started Teaching English",
+          "text": "Began professional work in English language teaching"
+        },
+        "method": {
+          "year": "2020",
+          "title": "Developed Teaching Method",
+          "text": "Focused on conversation and practical learning"
+        },
+        "online": {
+          "year": "2023",
+          "title": "Online Courses",
+          "text": "Started holding online classes for students"
+        }
+      }
+    },
+    "cta": {
+      "title": "?Ready to Start Learning English",
+      "description": ".Learn English faster and more effectively with a structured learning path",
+      "button": "Start Learning"
+    }
+  },
+  "courses": {
+    "hero": {
+      "badge": "Courses",
+      "titleLine1": "The Right Course for",
+      "titleLine2": "Your Learning Path",
+      "description": ".From beginner to advanced, courses designed to fit your goals, level, and schedule",
+      "primaryButton": "Sign up",
+      "secondaryButton": "Free Level Test"
+    },
+    "list": {
+      "badge": "Educational Courses",
+      "title": "Pick Your Own",
+      "highlight": " Learning Path",
+      "description": "Courses for every level, from beginner to advanced, with a personalized plan and full support."
+    },
+    "learningPath": {
+      "badge": "Learning Path",
+      "title": "Step by Step",
+      "highlight": " Toward Your Goal",
+      "description": "We're with you at every stage to help you progress with a clear, structured plan.",
+      "steps": {
+        "step1": {
+          "title": "Level Assessment",
+          "description": "First, your language level is determined."
+        },
+        "step2": {
+          "title": "Course Selection",
+          "description": "The best course matching your goal is selected."
+        },
+        "step3": {
+          "title": "Start Classes",
+          "description": "Sessions are held on a regular schedule."
+        },
+        "step4": {
+          "title": "Practice & Feedback",
+          "description": "Exercises are reviewed and feedback is given."
+        },
+        "step5": {
+          "title": "Final Evaluation",
+          "description": "Your progress is assessed and the next path is set."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Frequently Asked Questions",
+      "title": "Answers to",
+      "highlight": " Your Questions",
+      "description": "If you have a question, you'll probably find the answer here.",
+      "items": {
+        "item1": {
+          "question": "How do I enroll in a course?",
+          "answer": "Just pick your course from the Courses page and fill out the enrollment form."
+        },
+        "item2": {
+          "question": "Is there a free level assessment?",
+          "answer": "Yes, a free level assessment is held before the course begins."
+        },
+        "item3": {
+          "question": "Are classes held online or in person?",
+          "answer": "Classes are held online, so you can join from anywhere."
+        }
+      }
+    },
+    "cta": {
+      "badge": "Ready to Get Started?",
+      "titleLine1": "Start Learning",
+      "titleLine2": "a Language Today",
+      "description": "With a free level assessment, a personalized plan, and full support, begin your own learning path.",
+      "primaryButton": "Enroll in Courses",
+      "secondaryButton": "Free Level Test"
+    }
+  },
+  "resourcesPage": {
+    "badge": "Learning Resources",
+    "title": "Books and Resources",
+    "highlight": " We Use in Teaching",
+    "description": ".An overview of the resources, books, and teaching approach for each",
+    "loading": "...Loading",
+    "empty": ".No resources have been added yet",
+    "back": "Back to Resources",
+    "notFound": ".The resource you're looking for wasn't found",
+    "aboutBook": "About the Book",
+    "teachingMethod": "Teacher's Method",
+    "readMore": "Read More"
+  }
+}

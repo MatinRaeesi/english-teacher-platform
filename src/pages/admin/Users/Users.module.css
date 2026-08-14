@@ -1,0 +1,250 @@
+.usersPage {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.loadingBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 60px 0;
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+
+  border: 2px solid var(--border-color);
+  border-top-color: var(--primary);
+
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.errorMsg {
+  padding: 12px 16px;
+  border-radius: 12px;
+
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-size: 0.9rem;
+}
+
+/* --- کارت فیلترها --- */
+
+.filtersCard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+.searchWrap {
+  position: relative;
+}
+
+.searchIcon {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+
+  color: var(--primary);
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+.searchWrap input {
+  padding-right: 42px;
+}
+
+.roleSwitcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.roleTab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+
+  background: var(--white);
+  color: var(--gray);
+  font-size: 0.85rem;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.roleTab:nth-child(1) svg {
+  color: var(--primary);
+}
+.roleTab:nth-child(2) svg {
+  color: #2563eb;
+}
+.roleTab:nth-child(3) svg {
+  color: #b45309;
+}
+.roleTab:nth-child(4) svg {
+  color: #dc2626;
+}
+
+.roleTab:hover {
+  border-color: var(--primary);
+}
+
+.roleTabActive {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--white) !important;
+}
+
+.roleTabActive svg {
+  color: var(--white) !important;
+}
+
+.roleTabCount {
+  padding: 1px 8px;
+  border-radius: 999px;
+
+  background: rgba(100, 116, 139, 0.15);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.roleTabActive .roleTabCount {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* --- جدول --- */
+
+.tableCard {
+  padding: 0;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+}
+
+.table th {
+  display: table-cell;
+
+  text-align: right;
+  font-size: 13px;
+  color: var(--gray);
+  font-weight: 600;
+
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color);
+
+  background: rgba(109, 40, 217, 0.03);
+}
+
+.table th svg {
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.table th:nth-child(2) svg {
+  color: #2563eb;
+}
+
+.table th:nth-child(5) svg {
+  color: #16a34a;
+}
+
+.table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  color: var(--text);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background: rgba(109, 40, 217, 0.03);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.userCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.emailCell {
+  color: var(--gray);
+  direction: ltr;
+  text-align: right;
+}
+
+.dateCell {
+  color: var(--gray);
+  font-size: 13px;
+}
+
+/* --- آیکون داخل Badge نقش --- */
+
+.badgeIcon {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 5px;
+}
+
+/* --- وضعیت (فعال/معلق) --- */
+
+.statusPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 5px 14px;
+  border-radius: 999px;
+
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.statusActive {
+  background: rgba(22, 163, 74, 0.1);
+  color: #16a34a;
+}
+
+.statusSuspended {
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
+}
+
+/* --- دکمه‌ی عملیات --- */
+
+.table td button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

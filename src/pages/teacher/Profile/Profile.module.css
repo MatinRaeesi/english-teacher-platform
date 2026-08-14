@@ -1,0 +1,194 @@
+.profilePage {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.profileGrid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .profileGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- کارت آواتار --- */
+
+.avatarCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 32px 20px;
+  text-align: center;
+}
+
+.avatarWrapper {
+  position: relative;
+  width: fit-content;
+  margin-bottom: 10px;
+}
+
+.avatarOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%) translateY(35%);
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  border: 3px solid var(--white);
+
+  background: linear-gradient(135deg, var(--primary), var(--purple));
+  color: var(--white);
+
+  font-size: 1.05rem;
+  cursor: pointer;
+
+  box-shadow: 0 6px 16px rgba(109, 40, 217, 0.35);
+  transition: 0.25s ease;
+}
+
+.avatarOverlay:hover {
+  transform: translateX(-50%) translateY(35%) scale(1.08);
+}
+
+.avatarHint {
+  color: var(--gray);
+  font-size: 0.78rem;
+  margin-top: 4px;
+}
+
+.name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+}
+
+.role {
+  font-size: 14px;
+  color: var(--gray);
+  margin: 0 0 8px;
+}
+
+/* --- کارت فرم --- */
+
+.formCard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 28px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 640px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- فیلدها با آیکون رنگی --- */
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 10px;
+  color: var(--gray);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.fieldIcon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+  font-size: 0.95rem;
+}
+
+.iconName {
+  background: rgba(109, 40, 217, 0.1);
+  color: var(--primary);
+}
+
+.iconEmail {
+  background: rgba(37, 99, 235, 0.1);
+  color: #2563eb;
+}
+
+.iconPhone {
+  background: rgba(22, 163, 74, 0.1);
+  color: #16a34a;
+}
+
+.iconSpecialty {
+  background: rgba(234, 179, 8, 0.12);
+  color: #b45309;
+}
+
+.iconBio {
+  background: rgba(219, 39, 119, 0.1);
+  color: #db2777;
+}
+
+/* --- پیام‌ها --- */
+
+.errorMsg {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 14px;
+  border-radius: 10px;
+
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-size: 0.85rem;
+}
+
+.savedMsg {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  font-size: 14px;
+  color: var(--success);
+  font-weight: 500;
+}
+
+/* --- اکشن‌ها --- */
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+}

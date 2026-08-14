@@ -1,0 +1,80 @@
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.inputLabel {
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.inputWrapper {
+  position: relative;
+}
+
+.inputIcon {
+  position: absolute;
+  top: 50%;
+  right: 18px;
+  transform: translateY(-50%);
+  color: var(--gray);
+  font-size: 1.1rem;
+  transition: 0.25s ease;
+}
+
+.input {
+  width: 100%;
+  height: 56px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 0 52px 0 18px;
+  color: var(--text);
+  font-size: 1rem;
+  outline: none;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.input::placeholder {
+  color: var(--gray);
+}
+
+.input:hover {
+  background: var(--background);
+  border-color: var(--primary);
+}
+
+.input:focus {
+  background: var(--white);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.18);
+}
+
+.input:focus + .inputIcon {
+  color: var(--primary);
+}
+
+.errorInput {
+  border-color: var(--danger);
+}
+
+.errorInput:hover {
+  border-color: var(--danger);
+}
+
+.errorInput:focus {
+  border-color: var(--danger);
+  box-shadow: 0 0 0 4px var(--danger-bg);
+}
+
+.errorMessage {
+  color: var(--danger);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}

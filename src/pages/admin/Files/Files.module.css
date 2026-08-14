@@ -1,0 +1,179 @@
+.filesPage {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.loadingBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 60px 0;
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+
+  border: 2px solid var(--border-color);
+  border-top-color: var(--primary);
+
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.errorMsg {
+  padding: 12px 16px;
+  border-radius: 12px;
+
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-size: 0.9rem;
+}
+
+/* --- فیلترها --- */
+
+.filtersCard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 24px;
+}
+
+.searchWrap,
+.selectWrap {
+  position: relative;
+  flex: 1;
+  min-width: 220px;
+}
+
+.searchIcon,
+.filterIcon {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+
+  font-size: 1rem;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.searchIcon {
+  color: var(--primary);
+}
+
+.filterIcon {
+  color: #b45309;
+}
+
+.searchWrap input {
+  padding-right: 42px;
+}
+
+/* --- بخش‌ها (دسته‌بندی) --- */
+
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sectionIcon {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+  font-size: 1.1rem;
+}
+
+.sectionIcon.green {
+  background: rgba(22, 163, 74, 0.1);
+  color: #16a34a;
+}
+
+.sectionIcon.red {
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
+}
+
+.sectionIcon.orange {
+  background: rgba(234, 179, 8, 0.12);
+  color: #b45309;
+}
+
+.sectionIcon.blue {
+  background: rgba(37, 99, 235, 0.1);
+  color: #2563eb;
+}
+
+.sectionIcon.gray {
+  background: rgba(100, 116, 139, 0.12);
+  color: var(--gray);
+}
+
+.sectionTitle {
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.sectionCount {
+  padding: 2px 10px;
+  border-radius: 999px;
+
+  background: rgba(100, 116, 139, 0.12);
+  color: var(--gray);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.filesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .filtersCard {
+    flex-direction: column;
+    padding: 16px 18px;
+  }
+
+  .searchWrap,
+  .selectWrap {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .filesGrid {
+    grid-template-columns: 1fr;
+  }
+}

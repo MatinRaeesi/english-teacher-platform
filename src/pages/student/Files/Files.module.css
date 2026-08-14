@@ -1,0 +1,106 @@
+.files {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.errorMsg {
+  color: var(--danger);
+  font-size: 13px;
+}
+
+.loadingMsg {
+  color: var(--gray);
+  padding: 24px;
+}
+
+.categoryTabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 12px;
+}
+
+.categoryTab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1.5px solid var(--border-color);
+  border-radius: 999px;
+  background: var(--white);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.categoryTab:hover {
+  filter: brightness(0.97);
+}
+
+.categoryTabActive {
+  color: var(--white) !important;
+}
+
+.categoryCount {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 999px;
+  padding: 1px 7px;
+  font-size: 11px;
+}
+
+.categoryTab:not(.categoryTabActive) .categoryCount {
+  background: var(--background);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.fileWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fileMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.courseTag {
+  font-size: 11px;
+  color: var(--gray);
+  background: var(--background);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.targetTag {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--purple);
+  background: rgba(101, 20, 241, 0.1);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.targetTagGeneral {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--primary);
+  background: rgba(79, 70, 229, 0.08);
+  padding: 3px 8px;
+  border-radius: 999px;
+}

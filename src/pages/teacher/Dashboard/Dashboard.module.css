@@ -1,0 +1,130 @@
+.dashboardPage {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.loadingMsg {
+  color: var(--gray);
+  text-align: center;
+  padding: 40px 0;
+}
+
+.errorMsg {
+  padding: 12px 16px;
+  border-radius: 12px;
+
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-size: 0.9rem;
+}
+
+/* --- کارت‌های آمار --- */
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.statsGrid > * {
+  animation: fadeInUp 0.4s ease both;
+}
+
+.statsGrid > *:nth-child(2) {
+  animation-delay: 0.05s;
+}
+.statsGrid > *:nth-child(3) {
+  animation-delay: 0.1s;
+}
+.statsGrid > *:nth-child(4) {
+  animation-delay: 0.15s;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- شبکه‌ی اصلی --- */
+
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .mainGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sectionCard {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+
+  transition: box-shadow 0.25s ease;
+}
+
+.sectionCard:hover {
+  box-shadow: 0 12px 32px var(--shadow-color);
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.classesList,
+.assignmentsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  max-height: 420px;
+  overflow-y: auto;
+
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-color) transparent;
+}
+
+.classesList::-webkit-scrollbar,
+.assignmentsList::-webkit-scrollbar {
+  width: 5px;
+}
+
+.classesList::-webkit-scrollbar-thumb,
+.assignmentsList::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .statsGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}

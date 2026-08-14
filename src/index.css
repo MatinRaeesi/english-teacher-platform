@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #4f46e5;
+  --primary-dark: #201686;
+  --purple: #6514f1;
+  --navy: #0f172a;
+  --background: #f8fafc;
+  --text: #111827;
+  --gray: #64748b;
+  --white: #ffffff;
+
+  --border-color: #e2e8f0;
+  --border-color-r: #3341557e;
+  --shadow-color: rgba(15, 23, 42, 0.08);
+  --overlay-color: rgba(15, 23, 42, 0.5);
+
+  --success: #16a34a;
+  --success-bg: rgba(34, 197, 94, 0.12);
+  --danger: #dc2626;
+  --danger-bg: rgba(239, 68, 68, 0.12);
+}
+
+[data-theme="dark"] {
+  --primary: #6366f1;
+  --primary-dark: #4b41b9;
+  --purple: #8b5cf6;
+  --navy: #8295c0;
+  --background: #0f172a;
+  --text: #f1f5f9;
+  --gray: #94a3b8;
+  --white: #1e293b;
+
+  --border-color: #334155;
+  --border-color-r: #e2e8f081;
+  --shadow-color: rgba(0, 0, 0, 0.4);
+  --overlay-color: rgba(0, 0, 0, 0.7);
+
+  --success: #4ade80;
+  --success-bg: rgba(74, 222, 128, 0.14);
+  --danger: #f87171;
+  --danger-bg: rgba(248, 113, 113, 0.14);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  cursor: default;
+}
+
+body {
+  font-family: "Vazirmatn", sans-serif;
+  background: var(--background);
+  color: var(--text);
+  direction: rtl;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  width: 100%;
+  display: block;
+}

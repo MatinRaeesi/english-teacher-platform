@@ -1,0 +1,326 @@
+.assignmentsPage {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.filtersRow {
+  display: flex;
+  gap: 16px;
+  max-width: 260px;
+}
+
+.assignmentsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.assignmentCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+}
+
+.course {
+  font-size: 13px;
+  color: var(--gray);
+  margin: 0;
+}
+
+.due,
+.submissions {
+  font-size: 13px;
+  color: var(--text);
+  margin: 0;
+}
+
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.filtersRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.archiveButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+
+  background: var(--white);
+  color: var(--text);
+  font-size: 0.85rem;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.archiveButton:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* --- آیکون مخاطب تکلیف (شخصی/همگانی) --- */
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.targetIcon {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+  font-size: 1.1rem;
+}
+
+.targetIcon.personal {
+  background: rgba(219, 39, 119, 0.1);
+  color: #db2777;
+}
+
+.targetIcon.general {
+  background: rgba(37, 99, 235, 0.1);
+  color: #2563eb;
+}
+
+.assignedTo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #db2777;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.due {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: var(--gray);
+  font-size: 0.85rem;
+}
+
+/* --- سطح‌ها (badge رنگی) --- */
+
+.green {
+  background: rgba(22, 163, 74, 0.12);
+  color: #16a34a;
+}
+
+.orange {
+  background: rgba(234, 179, 8, 0.15);
+  color: #b45309;
+}
+
+.primary {
+  background: rgba(109, 40, 217, 0.12);
+  color: var(--primary);
+}
+
+/* --- فرم مودال --- */
+
+.field label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--gray);
+  font-size: 0.85rem;
+}
+
+.targetToggle {
+  display: flex;
+  gap: 10px;
+}
+
+.targetToggle button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+
+  background: var(--white);
+  color: var(--gray);
+  font-size: 0.85rem;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.targetActive {
+  border-color: var(--primary) !important;
+  background: rgba(109, 40, 217, 0.06) !important;
+  color: var(--primary) !important;
+  font-weight: 600;
+}
+
+/* --- بایگانی --- */
+
+.archiveSearchRow {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.archiveSearchIcon {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+
+  color: var(--gray);
+}
+
+.archiveSearchInput {
+  width: 100%;
+  padding: 12px 40px 12px 16px;
+
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+
+  background: var(--white);
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.archiveSearchInput:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.archiveList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.archiveItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+}
+
+.archiveInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.archiveInfo h4 {
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.archiveInfo span {
+  color: var(--gray);
+  font-size: 0.78rem;
+}
+
+.closeToggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.closeToggle.open {
+  background: rgba(22, 163, 74, 0.1);
+  color: #16a34a;
+}
+
+.closeToggle.open:hover {
+  background: rgba(22, 163, 74, 0.18);
+}
+
+.closeToggle.closed {
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
+}
+
+.closeToggle.closed:hover {
+  background: rgba(220, 38, 38, 0.18);
+}
+
+.viewSubmissionsBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.viewSubmissionsBtn:hover {
+  background: var(--primary-dark);
+}

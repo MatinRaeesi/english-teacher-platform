@@ -1,0 +1,235 @@
+.settingsPage {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sectionCard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 28px;
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.titleIcon {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+  font-size: 1.1rem;
+}
+
+.iconPurple {
+  background: rgba(109, 40, 217, 0.1);
+  color: var(--primary);
+}
+
+.iconBlue {
+  background: rgba(37, 99, 235, 0.1);
+  color: #2563eb;
+}
+
+.iconGreen {
+  background: rgba(22, 163, 74, 0.1);
+  color: #16a34a;
+}
+
+.iconOrange {
+  background: rgba(234, 179, 8, 0.12);
+  color: #b45309;
+}
+
+.iconPink {
+  background: rgba(219, 39, 119, 0.1);
+  color: #db2777;
+}
+
+.iconRed {
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
+}
+
+/* --- فرم رمز عبور --- */
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- اعلان‌ها --- */
+
+.prefsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.toggleRow:hover {
+  border-color: var(--primary);
+  background: rgba(109, 40, 217, 0.03);
+}
+
+.toggleLabel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.rowIcon {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.toggleRow input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+/* --- متن راهنما --- */
+
+.helperText {
+  color: var(--gray);
+  font-size: 0.85rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* --- پیام‌ها --- */
+
+.errorMsg {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 14px;
+  border-radius: 10px;
+
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-size: 0.85rem;
+}
+
+.savedMsg {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  font-size: 0.85rem;
+  color: var(--success);
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+/* --- منطقه‌ی خطر --- */
+
+.dangerCard {
+  border: 1px solid rgba(220, 38, 38, 0.2);
+}
+
+.dangerText {
+  color: var(--gray);
+  font-size: 0.85rem;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.deactivateBox {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  padding: 18px;
+  border-radius: 14px;
+
+  background: rgba(220, 38, 38, 0.04);
+  border: 1px solid rgba(220, 38, 38, 0.15);
+}
+
+.deactivateActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.confirmDeactivateBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+
+  background: #dc2626;
+  color: var(--white);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.confirmDeactivateBtn:hover:not(:disabled) {
+  background: #b91c1c;
+}
+
+.confirmDeactivateBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

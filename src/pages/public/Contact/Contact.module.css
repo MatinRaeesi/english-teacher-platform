@@ -1,0 +1,205 @@
+.contactPage {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 40px 20px 80px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(79, 70, 229, 0.1);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 6px 0 0;
+}
+
+.hero p {
+  font-size: 14px;
+  color: var(--gray);
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cardTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 8px;
+}
+
+/* ---------- Quick contact ---------- */
+.quickContactCard {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.noSocial {
+  font-size: 13px;
+  color: var(--gray);
+}
+
+.quickContactList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quickContactRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.quickContactRow:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px var(--shadow-color);
+}
+
+.quickContactRow.instagram {
+  background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af, #515bd4);
+}
+
+.quickContactRow.telegram {
+  background: #26a5e4;
+}
+
+.quickContactRow.whatsapp {
+  background: #25d366;
+}
+
+.quickContactIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.quickContactText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.quickContactLabel {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.quickContactHint {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.quickContactArrow {
+  font-size: 16px;
+  opacity: 0.85;
+}
+
+/* ---------- Side column ---------- */
+.sideColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.infoCard {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.infoRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.infoIcon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.infoIcon.primary { background: var(--primary); }
+.infoIcon.purple { background: var(--purple); }
+.infoIcon.green { background: #16a34a; }
+.infoIcon.orange { background: #ea580c; }
+
+.infoRow div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.infoLabel {
+  font-size: 12px;
+  color: var(--gray);
+}
+
+.infoValue {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+}

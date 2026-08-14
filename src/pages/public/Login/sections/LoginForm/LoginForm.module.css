@@ -1,0 +1,140 @@
+.loginFormSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  padding: 20px 0;
+}
+
+.loginFormCard {
+  width: 100%;
+  max-width: 420px;
+
+  animation: fadeIn 0.4s ease both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.loginBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 8px 18px;
+  border-radius: 999px;
+  margin-bottom: 20px;
+
+  background: rgba(109, 40, 217, 0.1);
+  color: var(--primary);
+
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.loginTitle {
+  color: var(--text);
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.loginDescription {
+  color: var(--gray);
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.loginOptions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.rememberMe {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--gray);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.rememberMe input {
+  accent-color: var(--primary);
+}
+
+.forgotPassword {
+  color: var(--primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.forgotPassword:hover {
+  color: var(--primary-dark);
+}
+
+.loginButton {
+  width: 100%;
+  justify-content: center;
+}
+
+.registerText {
+  margin-top: 35px;
+  text-align: center;
+  color: var(--gray);
+}
+
+.registerText a {
+  color: var(--primary);
+  text-decoration: none;
+  margin-right: 8px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.registerText a:hover {
+  color: var(--primary-dark);
+}
+
+.errorMessage {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin: -8px 0 4px;
+
+  background: var(--danger-bg);
+  color: var(--danger);
+
+  font-size: 13px;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .loginTitle {
+    font-size: 2rem;
+  }
+}

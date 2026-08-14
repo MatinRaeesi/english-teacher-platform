@@ -1,0 +1,161 @@
+.registerSection {
+  width: 100%;
+}
+
+
+.registerCard {
+  width: 100%;
+  max-width: 480px;
+  margin: auto;
+}
+
+
+
+.badge {
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 9px 18px;
+
+  margin-bottom: 22px;
+
+  border-radius: 999px;
+
+  background: rgba(109, 40, 217, 0.12);
+
+  color: #c4b5fd;
+
+  border: 1px solid rgba(109, 40, 217, 0.25);
+
+  font-weight: 600;
+
+}
+
+
+
+.title {
+
+  font-size: 2.7rem;
+
+  color: var(--white);
+
+  margin-bottom: 12px;
+
+  font-weight: 700;
+
+  line-height: 1.4;
+
+}
+
+
+
+.description {
+
+  color: #cbd5e1;
+
+  margin-bottom: 36px;
+
+  line-height: 1.9;
+
+}
+
+
+
+.form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 22px;
+
+}
+
+
+
+.checkbox {
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 12px;
+
+  color: #e2e8f0;
+
+  cursor: pointer;
+
+  line-height: 1.8;
+
+}
+
+
+
+.checkbox input {
+
+  margin-top: 4px;
+
+  accent-color: var(--primary-purple);
+
+}
+
+
+
+.button {
+
+  width: 100%;
+
+  justify-content: center;
+
+  margin-top: 8px;
+
+}
+
+
+
+.button:hover {
+
+  background: var(--dark-purple);
+
+}
+
+
+
+.loginText {
+
+  margin-top: 34px;
+
+  text-align: center;
+
+  color: #cbd5e1;
+
+  font-size: .95rem;
+
+}
+
+
+
+.loginText a {
+
+  margin-right: 8px;
+
+  color: #c4b5fd;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: .3s ease;
+
+}
+
+
+
+.loginText a:hover {
+
+  color: var(--white);
+
+}

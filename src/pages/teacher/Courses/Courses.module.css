@@ -1,0 +1,17 @@
+.coursesPage {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.filtersRow {
+  display: flex;
+  gap: 16px;
+  max-width: 260px;
+}
+
+.coursesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 22px;
+}

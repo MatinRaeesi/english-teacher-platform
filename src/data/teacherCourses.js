@@ -1,0 +1,38 @@
+export const teacherCourses = [
+  {
+    id: 1,
+    title: "Intermediate English",
+    level: "Intermediate",
+    studentsCount: 18,
+    lessonsCount: 24,
+    progress: 60,
+    schedule: "شنبه و دوشنبه - ۱۶:۰۰",
+  },
+  {
+    id: 2,
+    title: "Advanced Conversation",
+    level: "Advanced",
+    studentsCount: 12,
+    lessonsCount: 16,
+    progress: 40,
+    schedule: "سه‌شنبه - ۱۰:۳۰",
+  },
+  {
+    id: 3,
+    title: "IELTS Prep",
+    level: "Advanced",
+    studentsCount: 22,
+    lessonsCount: 30,
+    progress: 25,
+    schedule: "چهارشنبه - ۱۸:۰۰",
+  },
+  {
+    id: 4,
+    title: "Beginner English",
+    level: "Beginner",
+    studentsCount: 15,
+    lessonsCount: 20,
+    progress: 80,
+    schedule: "یکشنبه - ۱۷:۰۰",
+  },
+];

@@ -1,0 +1,38 @@
+export const teacherAssignments = [
+  {
+    id: 1,
+    title: "Essay Writing - Unit 4",
+    course: "Advanced Conversation",
+    dueDate: "2026-07-22",
+    submissions: 7,
+    total: 12,
+    status: "open",
+  },
+  {
+    id: 2,
+    title: "Listening Quiz - Unit 3",
+    course: "Intermediate English",
+    dueDate: "2026-07-18",
+    submissions: 10,
+    total: 10,
+    status: "closed",
+  },
+  {
+    id: 3,
+    title: "Speaking Practice Recording",
+    course: "IELTS Prep",
+    dueDate: "2026-07-25",
+    submissions: 4,
+    total: 15,
+    status: "open",
+  },
+  {
+    id: 4,
+    title: "Vocabulary Worksheet - Unit 1",
+    course: "Beginner English",
+    dueDate: "2026-07-20",
+    submissions: 12,
+    total: 15,
+    status: "open",
+  },
+];

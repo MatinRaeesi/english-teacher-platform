@@ -1,0 +1,73 @@
+.learningPathSection {
+  padding: 120px 8%;
+  background: var(--background);
+}
+
+.learningPathContainer {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  position: relative;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  right: 24px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(139, 92, 246, 0.25);
+}
+
+.timelineItem {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  position: relative;
+}
+
+.timelineNumber {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--purple);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  flex-shrink: 0;
+  z-index: 2;
+  box-shadow: 0 4px 14px var(--shadow-color);
+}
+
+.timelineContent {
+  background: var(--white);
+  padding: 25px;
+  border-radius: 18px;
+  border: 1px solid var(--border-color);
+  width: 100%;
+  box-shadow: 0 4px 16px var(--shadow-color);
+}
+
+.timelineContent h3 {
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.timelineContent p {
+  color: var(--gray);
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .timeline::before {
+    display: none;
+  }
+}

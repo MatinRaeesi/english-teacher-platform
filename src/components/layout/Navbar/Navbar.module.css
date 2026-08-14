@@ -1,0 +1,526 @@
+.navbar {
+  position: sticky;
+  z-index: 1000;
+
+  width: 100%;
+  padding: 18px 0;
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  background: rgba(255, 255, 255, 0.75);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.navbarContainer {
+  width: 92%;
+  max-width: 1400px;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* --- لوگو --- */
+
+.navbarLogo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.navbarLogo a {
+  display: flex;
+  align-items: center;
+}
+
+.navbarLogo img {
+  height: 100px;
+  width: auto;
+
+  object-fit: contain;
+  border-radius: 10px;
+
+  transition: transform 0.25s ease;
+}
+
+.navbarLogo a:hover img {
+  transform: scale(1.05);
+}
+
+/* --- منوی دسکتاپ --- */
+
+.navbarMenu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navbarLink {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.navbarLink:hover {
+  color: var(--primary);
+}
+
+.navbarLink::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -8px;
+
+  width: 0;
+  height: 2px;
+  border-radius: 10px;
+
+  background: linear-gradient(90deg, #6d28d9, #4c1d95);
+  transition: 0.3s;
+}
+
+.navbarLink:hover::after {
+  width: 100%;
+}
+
+/* --- آیکون هر لینک، با رنگ اختصاصی --- */
+
+.linkIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.linkIcon.purple {
+  background: rgba(147, 51, 234, 0.1);
+  color: #9333ea;
+}
+
+.linkIcon.primary {
+  background: rgba(109, 40, 217, 0.1);
+  color: var(--primary);
+}
+
+.linkIcon.blue {
+  background: rgba(37, 99, 235, 0.1);
+  color: #2563eb;
+}
+
+.linkIcon.green {
+  background: rgba(22, 163, 74, 0.1);
+  color: #16a34a;
+}
+
+.linkIcon.orange {
+  background: rgba(234, 179, 8, 0.12);
+  color: #b45309;
+}
+
+/* --- اکشن‌های دسکتاپ (زبان/تم/کاربر) --- */
+
+.navbarActions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.navbarActions button,
+.mobileDrawerAction button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.iconToggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  width: auto;
+  height: 44px;
+  padding: 0 14px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: rgba(109, 40, 217, 0.08);
+  color: var(--primary);
+
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.iconToggle:hover {
+  background: rgba(109, 40, 217, 0.15);
+}
+
+.toggleLabel {
+  font-size: 0.8rem;
+}
+
+/* --- کاربر لاگین‌شده (آواتار + اسم) --- */
+
+.navbarUser {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 6px 14px 6px 6px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.navbarUser:hover {
+  border-color: var(--primary);
+  background: rgba(109, 40, 217, 0.04);
+}
+
+.navbarUserName {
+  color: var(--text);
+  font-size: 0.88rem;
+  font-weight: 600;
+
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* --- ناحیه‌ی کاربر موبایل (کنار دکمه‌ی همبرگری) --- */
+
+.mobileUserArea {
+  display: none;
+  align-items: center;
+}
+
+.mobileUserArea .navbarUser {
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+
+  padding: 4px 8px;
+  border: none;
+}
+
+.mobileUserArea .navbarUserName {
+  display: block;
+
+  max-width: 70px;
+  font-size: 0.68rem;
+  text-align: center;
+}
+
+.mobileUserArea > a > button,
+.mobileUserArea button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  white-space: nowrap;
+}
+
+/* --- دکمه‌ی همبرگری --- */
+
+.mobileMenuButton {
+  display: none;
+
+  width: 56px;
+  height: 56px;
+  border: none;
+  border-radius: 18px;
+
+  background: rgba(109, 40, 217, 0.08);
+  cursor: pointer;
+
+  position: relative;
+  z-index: 3000;
+  flex-shrink: 0;
+}
+
+.hamburgerLine {
+  position: absolute;
+  right: 16px;
+
+  width: 24px;
+  height: 2px;
+  border-radius: 10px;
+
+  background: var(--primary);
+  transition: 0.35s;
+}
+
+.hamburgerLine:nth-child(1) {
+  top: 20px;
+}
+
+.hamburgerLine:nth-child(2) {
+  top: 27px;
+}
+
+.hamburgerLine:nth-child(3) {
+  top: 34px;
+}
+
+.lineOneActive {
+  transform: rotate(45deg);
+  top: 27px;
+}
+
+.lineTwoActive {
+  opacity: 0;
+}
+
+.lineThreeActive {
+  transform: rotate(-45deg);
+  top: 27px;
+}
+
+/* --- دراور موبایل --- */
+
+.mobileDrawer {
+  position: fixed;
+  top: 0;
+  right: -100%;
+
+  width: 320px;
+  height: 100vh;
+
+  background: rgba(11, 17, 32, 0.96);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  z-index: 2000;
+  padding: 28px;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: 0.4s;
+
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(167, 139, 250, 0.5) transparent;
+}
+
+.mobileDrawer::-webkit-scrollbar {
+  width: 6px;
+}
+
+.mobileDrawer::-webkit-scrollbar-thumb {
+  background: rgba(167, 139, 250, 0.5);
+  border-radius: 10px;
+}
+
+.mobileDrawerOpen {
+  right: 0;
+}
+
+.mobileDrawerHeader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.mobileDrawerLogoImg {
+  height: 56px;
+  width: auto;
+  object-fit: contain;
+}
+
+.closeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.closeButton:hover {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+}
+
+.mobileDrawerMenu {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.mobileDrawerMenu a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+
+  transition: 0.3s;
+}
+
+.mobileDrawerMenu a:hover {
+  color: #a78bfa;
+  transform: translateX(-4px);
+}
+
+.mobileDrawerToggles {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  margin-top: 30px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.iconToggleDark {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px 16px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.06);
+  color: white;
+
+  font-size: 0.95rem;
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.iconToggleDark:hover {
+  background: rgba(167, 139, 250, 0.15);
+  color: #a78bfa;
+}
+
+.mobileOverlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  z-index: 1500;
+}
+
+/* --- حالت تاریک --- */
+
+:global([data-theme="dark"]) .navbar {
+  background: rgba(11, 17, 32, 0.75);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+:global([data-theme="dark"]) .navbarLink {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+:global([data-theme="dark"]) .navbarLink:hover {
+  color: #c4b5fd;
+}
+
+:global([data-theme="dark"]) .iconToggle {
+  background: rgba(255, 255, 255, 0.08);
+  color: #c4b5fd;
+}
+
+:global([data-theme="dark"]) .iconToggle:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+:global([data-theme="dark"]) .navbarUser {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+:global([data-theme="dark"]) .navbarUser:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+:global([data-theme="dark"]) .navbarUserName {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+:global([data-theme="dark"]) .mobileMenuButton {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+:global([data-theme="dark"]) .hamburgerLine {
+  background: #c4b5fd;
+}
+
+/* --- ریسپانسیو --- */
+
+@media (max-width: 992px) {
+  .navbarMenu {
+    display: none;
+  }
+
+  .navbarActions {
+    display: none;
+  }
+
+  .mobileUserArea {
+    display: flex;
+  }
+
+  .mobileMenuButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navbarLogo img {
+    height: 70px;
+  }
+}
+
+@media (max-width: 576px) {
+  .mobileDrawer {
+    width: 100%;
+  }
+
+  .navbarLogo img {
+    height: 70px;
+  }
+}

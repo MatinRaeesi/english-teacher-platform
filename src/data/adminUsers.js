@@ -1,0 +1,42 @@
+export const adminUsers = [
+  {
+    id: 1,
+    fullName: "علی محمدی",
+    email: "ali.mohammadi@example.com",
+    role: "student",
+    status: "active",
+    joinedAt: "2026-03-12",
+  },
+  {
+    id: 2,
+    fullName: "سارا احمدی",
+    email: "sara.ahmadi@example.com",
+    role: "teacher",
+    status: "active",
+    joinedAt: "2026-02-05",
+  },
+  {
+    id: 3,
+    fullName: "محمد رضایی",
+    email: "m.rezaei@example.com",
+    role: "student",
+    status: "suspended",
+    joinedAt: "2026-05-20",
+  },
+  {
+    id: 4,
+    fullName: "نگار کریمی",
+    email: "negar.karimi@example.com",
+    role: "teacher",
+    status: "active",
+    joinedAt: "2026-01-18",
+  },
+  {
+    id: 5,
+    fullName: "حسین طاهری",
+    email: "h.taheri@example.com",
+    role: "student",
+    status: "active",
+    joinedAt: "2026-06-01",
+  },
+];

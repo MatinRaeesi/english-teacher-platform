@@ -1,0 +1,300 @@
+.messagesPage {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  height: 100%;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 20px;
+  height: 620px;
+}
+
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+}
+
+.conversationList {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.searchBox {
+  position: relative;
+  padding: 14px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.searchIcon {
+  position: absolute;
+  top: 50%;
+  right: 26px;
+  transform: translateY(-50%);
+  color: var(--gray);
+  font-size: 14px;
+}
+
+.searchInput {
+  width: 100%;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: var(--background);
+  color: var(--text);
+  padding: 0 36px 0 12px;
+  font-size: 13px;
+  outline: none;
+}
+
+.searchInput:focus {
+  border-color: var(--primary);
+}
+
+.conversationItems {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px;
+  overflow-y: auto;
+}
+
+.conversationItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: right;
+  width: 100%;
+}
+
+.conversationItem:hover {
+  background: var(--background);
+}
+
+.conversationItem.active {
+  background: var(--background);
+}
+
+.conversationInfo {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.studentName {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.lastMessage {
+  font-size: 12px;
+  color: var(--gray);
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chatPanel {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+
+.chatHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.chatHeaderInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.chatHeaderName {
+  font-weight: 600;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.chatHeaderRole {
+  font-size: 12px;
+  color: var(--gray);
+}
+
+.chatBody {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.noMessagesYet {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--gray);
+  font-size: 13px;
+}
+
+.noMessagesIcon {
+  font-size: 28px;
+  color: var(--primary);
+}
+
+.bubble {
+  max-width: 70%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+}
+
+.bubbleOther {
+  align-self: flex-start;
+  background: var(--background);
+  color: var(--text);
+}
+
+.bubbleSelf {
+  align-self: flex-end;
+  background: var(--primary);
+  color: var(--white);
+}
+
+.bubbleTime {
+  display: block;
+  font-size: 10px;
+  opacity: 0.7;
+  margin-top: 4px;
+}
+
+.chatInput {
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  border-top: 1px solid var(--border-color);
+}
+
+.chatInput input,
+.chatInput > *:first-child {
+  flex: 1;
+}
+
+.noConversation {
+  padding: 24px;
+  color: var(--gray);
+}
+
+.errorMsg {
+  color: var(--danger);
+  font-size: 13px;
+}
+
+.loadingMsg {
+  color: var(--gray);
+  padding: 24px;
+}
+
+/* Modal گفتگوی جدید */
+.newChatSearchRow,
+.archiveSearchRow {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.archiveSearchIcon {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  color: var(--gray);
+  font-size: 14px;
+}
+
+.archiveSearchInput {
+  width: 100%;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: var(--background);
+  color: var(--text);
+  padding: 0 40px 0 14px;
+  font-size: 14px;
+  outline: none;
+}
+
+.archiveSearchInput:focus {
+  border-color: var(--primary);
+}
+
+.studentPickList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.studentPickItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: right;
+  width: 100%;
+}
+
+.studentPickItem:hover {
+  background: var(--background);
+}
+
+.studentPickInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.studentEmail {
+  font-size: 12px;
+  color: var(--gray);
+}
+
+.plusIcon {
+  color: var(--primary);
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.alreadyChatting {
+  font-size: 11px;
+  color: var(--gray);
+  background: var(--background);
+  padding: 4px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}

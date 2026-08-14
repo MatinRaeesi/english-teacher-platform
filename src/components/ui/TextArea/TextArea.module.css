@@ -1,0 +1,54 @@
+.textAreaGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.textAreaLabel {
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.textArea {
+  width: 100%;
+  min-height: 160px;
+  resize: vertical;
+  padding: 18px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  color: var(--text);
+  font-size: 1rem;
+  outline: none;
+  transition: 0.25s ease;
+  line-height: 1.8;
+}
+
+.textArea::placeholder {
+  color: var(--gray);
+}
+
+.textArea:hover {
+  border-color: var(--primary);
+}
+
+.textArea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.18);
+}
+
+.errorTextArea {
+  border-color: var(--danger);
+}
+
+.errorTextArea:focus {
+  border-color: var(--danger);
+  box-shadow: 0 0 0 4px var(--danger-bg);
+}
+
+.errorMessage {
+  color: var(--danger);
+  font-size: 0.85rem;
+}

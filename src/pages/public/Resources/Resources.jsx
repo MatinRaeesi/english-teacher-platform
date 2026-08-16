@@ -7,6 +7,7 @@ import styles from "./Resources.module.css";
 import SectionHeader from "../../../components/ui/SectionHeader/SectionHeader";
 import resourceService from "../../../services/resourceService";
 import Reveal from "../../../components/ui/Reveal/Reveal";
+import SEO from "../../../components/SEO/SEO";
 
 const BACKEND_URL =
   import.meta.env.VITE_API_URL?.replace("/api", "") || "http://localhost:5000";
@@ -33,6 +34,13 @@ const Resources = () => {
   const isEn = i18n.language === "en";
 
   return (
+    <>
+      <SEO
+        title="منابع آموزشی | English Teacher"
+        description="کتاب‌ها و منابع آموزشی معرفی‌شده برای یادگیری زبان انگلیسی"
+        keywords="منابع آموزش زبان, کتاب زبان انگلیسی, معرفی کتاب انگلیسی"
+      />
+      
     <Reveal>
       <section className={styles.resourcesSection}>
         <div className={styles.resourcesContainer}>
@@ -109,6 +117,7 @@ const Resources = () => {
         </div>
       </section>
     </Reveal>
+    </>
   );
 };
 

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
 import styles from "./LoginForm.module.css";
 
@@ -14,6 +15,7 @@ import useAuth from "../../../../../hooks/useAuth";
 const LoginForm = () => {
   const { login } = useAuth();
   const navigate = useNavigate();
+  const { t } = useTranslation();
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -38,17 +40,15 @@ const LoginForm = () => {
   return (
     <section className={styles.loginFormSection}>
       <div className={styles.loginFormCard}>
-        <span className={styles.loginBadge}>ورود به حساب</span>
+        <span className={styles.loginBadge}>{t("auth.login.form.badge")}</span>
 
-        <h1 className={styles.loginTitle}>خوش برگشتی</h1>
+        <h1 className={styles.loginTitle}>{t("auth.login.form.title")}</h1>
 
-        <p className={styles.loginDescription}>
-          اطلاعات حساب کاربری خود را وارد کنید.
-        </p>
+        <p className={styles.loginDescription}>{t("auth.login.form.description")}</p>
 
         <form className={styles.loginForm} onSubmit={handleSubmit}>
           <Input
-            label="ایمیل"
+            label={t("auth.login.form.email")}
             type="email"
             placeholder="example@email.com"
             icon={<FiMail />}
@@ -60,7 +60,7 @@ const LoginForm = () => {
           />
 
           <Input
-            label="رمز عبور"
+            label={t("auth.login.form.password")}
             type="password"
             placeholder="••••••••"
             icon={<FiLock />}
@@ -74,11 +74,11 @@ const LoginForm = () => {
           <div className={styles.loginOptions}>
             <label className={styles.rememberMe}>
               <input type="checkbox" />
-              مرا به خاطر بسپار
+              {t("auth.login.form.rememberMe")}
             </label>
 
             <a href="#" className={styles.forgotPassword}>
-              فراموشی رمز عبور
+              {t("auth.login.form.forgotPassword")}
             </a>
           </div>
 
@@ -89,13 +89,13 @@ const LoginForm = () => {
             type="submit"
             disabled={isLoading}
           >
-            {isLoading ? "در حال ورود..." : "ورود"}
+            {isLoading ? t("auth.login.form.submitting") : t("auth.login.form.submit")}
           </Button>
         </form>
 
         <p className={styles.registerText}>
-          حساب کاربری ندارید؟
-          <Link to="/register">ثبت نام</Link>
+          {t("auth.login.form.noAccount")}
+          <Link to="/register">{t("auth.login.form.register")}</Link>
         </p>
       </div>
     </section>

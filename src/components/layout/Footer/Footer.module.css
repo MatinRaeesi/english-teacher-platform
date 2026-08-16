@@ -67,12 +67,8 @@
 /* Brand */
 
 .footerLogo {
-  font-size: 34px;
-  font-weight: 900;
-
-  background: linear-gradient(135deg, #a78bfa, #ffffff);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  height: 150px;
+  width: auto;
 }
 
 .footerText {

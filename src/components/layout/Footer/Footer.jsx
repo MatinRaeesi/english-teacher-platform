@@ -33,7 +33,7 @@ const Footer = () => {
         <div className={styles.footerContainer}>
           {/* Brand */}
           <div className={styles.footerBrand}>
-            <h2 className={styles.footerLogo}>استاد نگار</h2>
+            <img src="/images/logoW.png" alt="RN" className={styles.footerLogo} />
             <p className={styles.footerText}>{t("footer.description")}</p>
           </div>
 
@@ -102,14 +102,17 @@ const Footer = () => {
 
         {/* Bottom */}
         <div className={styles.footerBottom}>
-          <p>
-            {t("footer.copyright")} <br /> {t("footer.developer")}{" "}
-            <a href="https://matinraeesi.ir" className={styles.developerLink}>
+          <p>{t("footer.copyright")}</p>
+          <span className={styles.madeWith}>
+            <a
+              href="https://matinraeesi.ir"
+              target="_blank"
+              rel="noreferrer"
+              className={styles.developerLink}
+            >
               MR
             </a>
-          </p>
-          <span className={styles.madeWith}>
-            Made with <FiHeart className={styles.heartIcon} />
+            by <FiHeart className={styles.heartIcon} /> Made with
           </span>
         </div>
       </footer>

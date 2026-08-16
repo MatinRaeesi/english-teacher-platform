@@ -280,5 +280,62 @@
     "aboutBook": "About the Book",
     "teachingMethod": "Teacher's Method",
     "readMore": "Read More"
+  },
+  "auth": {
+    "register": {
+      "seo": {
+        "title": "Register | English Teacher",
+        "description": "Sign up for classes with teacher Nahidian"
+      },
+      "banner": {
+        "badge": "Join Our Platform",
+        "title": "Start Your Journey to Success",
+        "subtitle": "Sign Up Today",
+        "description": ".By creating an account, you'll get access to all courses, exercises, learning files, and direct communication with your teacher"
+      },
+      "form": {
+        "badge": "Create Account",
+        "title": "Sign Up",
+        "description": ".Fill in the information below",
+        "fullName": "Full Name",
+        "fullNamePlaceholder": "e.g. John Smith",
+        "email": "Email",
+        "phone": "Phone Number",
+        "phonePlaceholder": "09*********",
+        "password": "Password",
+        "confirmPassword": "Confirm Password",
+        "passwordMismatch": "Password and confirmation do not match",
+        "terms": ".I accept the terms and conditions of use",
+        "submitting": "Signing up...",
+        "submit": "Sign Up",
+        "haveAccount": "?Already have an account",
+        "login": "Login"
+      }
+    },
+    "login": {
+      "seo": {
+        "title": "Login | English Teacher",
+        "description": "Log in to your student panel"
+      },
+      "banner": {
+        "badge": "English Learning Platform",
+        "title": "Welcome Back 👋",
+        "titleHighlight": " Continue Your Learning Journey",
+        "description": ".Log in to your dedicated panel, submit your exercises, access learning files, and connect directly with your teacher"
+      },
+      "form": {
+        "badge": "Log In",
+        "title": "Welcome Back",
+        "description": ".Enter your account credentials",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "?Forgot password",
+        "submitting": "...Logging in",
+        "submit": "Log In",
+        "noAccount": "?Don't have an account",
+        "register": "Sign up"
+      }
+    }
   }
 }

@@ -280,5 +280,62 @@
     "aboutBook": "درباره کتاب",
     "teachingMethod": "نحوه تدریس استاد",
     "readMore": "بیشتر بخوانید"
+  },
+  "auth": {
+    "register": {
+      "seo": {
+        "title": "ثبت نام | Register",
+        "description": "ثبت نام در کلاس های استاد ناهیدیان"
+      },
+      "banner": {
+        "badge": "Join Our Platform",
+        "title": "شروع مسیر موفقیت",
+        "subtitle": "همین امروز ثبت نام کن",
+        "description": "با ساخت حساب کاربری به تمام دوره‌ها، تمرین‌ها، فایل‌های آموزشی و ارتباط مستقیم با استاد دسترسی خواهی داشت."
+      },
+      "form": {
+        "badge": "ایجاد حساب",
+        "title": "ثبت نام",
+        "description": "اطلاعات زیر را تکمیل کنید.",
+        "fullName": "نام و نام خانوادگی",
+        "fullNamePlaceholder": "مثلاً علی رضایی",
+        "email": "ایمیل",
+        "phone": "شماره موبایل",
+        "phonePlaceholder": "09*********",
+        "password": "رمز عبور",
+        "confirmPassword": "تکرار رمز عبور",
+        "passwordMismatch": "رمز عبور و تکرار آن یکسان نیستند",
+        "terms": "قوانین و شرایط استفاده را می‌پذیرم.",
+        "submitting": "در حال ثبت‌نام...",
+        "submit": "ثبت نام",
+        "haveAccount": "قبلاً ثبت نام کرده‌اید؟",
+        "login": "ورود"
+      }
+    },
+    "login": {
+      "seo": {
+        "title": "ورود | Login",
+        "description": "ورود به پنل دانشجویی"
+      },
+      "banner": {
+        "badge": "English Learning Platform",
+        "title": "خوش اومدی 👋",
+        "titleHighlight": " دوباره یادگیری رو شروع کن",
+        "description": "به پنل اختصاصی خودت وارد شو، تمرین‌هات رو ارسال کن، فایل‌های آموزشی رو دریافت کن و مستقیماً با استاد در ارتباط باش."
+      },
+      "form": {
+        "badge": "ورود به حساب",
+        "title": "خوش برگشتی",
+        "description": "اطلاعات حساب کاربری خود را وارد کنید.",
+        "email": "ایمیل",
+        "password": "رمز عبور",
+        "rememberMe": "مرا به خاطر بسپار",
+        "forgotPassword": "فراموشی رمز عبور",
+        "submitting": "در حال ورود...",
+        "submit": "ورود",
+        "noAccount": "حساب کاربری ندارید؟",
+        "register": "ثبت نام"
+      }
+    }
   }
 }

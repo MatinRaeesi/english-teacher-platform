@@ -4,6 +4,8 @@ import { useTranslation } from "react-i18next";
 import { FiBookOpen, FiArrowRight, FiEdit3, FiUser } from "react-icons/fi";
 import Reveal from "../../../components/ui/Reveal/Reveal";
 
+import SEO from "../../../components/SEO/SEO"
+
 import styles from "./ResourceDetail.module.css";
 import resourceService from "../../../services/resourceService";
 
@@ -55,6 +57,12 @@ const ResourceDetail = () => {
     : resource.teachingMethod;
 
   return (
+    <>
+    <SEO
+        title={`${title} | منابع آموزشی`}
+        description={shortDescription}
+      />
+
     <Reveal>
       <article className={styles.detailSection}>
         <div className={styles.detailContainer}>
@@ -114,6 +122,7 @@ const ResourceDetail = () => {
         </div>
       </article>
     </Reveal>
+    </>
   );
 };
 

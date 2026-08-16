@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 
 const SEO = ({
-  title = "English Teacher | آموزش زبان انگلیسی",
+  title = "English Teacher | ریحانه ناهیدیان",
   description = "آموزش تخصصی زبان انگلیسی با استاد ریری",
   keywords = "آموزش زبان انگلیسی, کلاس آنلاین انگلیسی, دوره زبان",
 }) => {

@@ -1,5 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
 import styles from "./RegisterForm.module.css";
 
@@ -13,6 +15,7 @@ import useAuth from "../../../../../hooks/useAuth";
 const RegisterForm = () => {
   const { register } = useAuth();
   const navigate = useNavigate();
+  const { t } = useTranslation();
 
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
@@ -27,7 +30,7 @@ const RegisterForm = () => {
     setError("");
 
     if (password !== confirmPassword) {
-      setError("رمز عبور و تکرار آن یکسان نیستند");
+      setError(t("auth.register.form.passwordMismatch"));
       return;
     }
 
@@ -45,16 +48,16 @@ const RegisterForm = () => {
   return (
     <section className={styles.registerSection}>
       <div className={styles.registerCard}>
-        <span className={styles.badge}>ایجاد حساب</span>
+        <span className={styles.badge}>{t("auth.register.form.badge")}</span>
 
-        <h1 className={styles.title}>ثبت نام</h1>
+        <h1 className={styles.title}>{t("auth.register.form.title")}</h1>
 
-        <p className={styles.description}>اطلاعات زیر را تکمیل کنید.</p>
+        <p className={styles.description}>{t("auth.register.form.description")}</p>
 
         <form className={styles.form} onSubmit={handleSubmit}>
           <Input
-            label="نام و نام خانوادگی"
-            placeholder="مثلاً علی رضایی"
+            label={t("auth.register.form.fullName")}
+            placeholder={t("auth.register.form.fullNamePlaceholder")}
             icon={<FiUser />}
             value={fullName}
             onChange={(e) => {
@@ -64,7 +67,7 @@ const RegisterForm = () => {
           />
 
           <Input
-            label="ایمیل"
+            label={t("auth.register.form.email")}
             type="email"
             placeholder="example@email.com"
             icon={<FiMail />}
@@ -76,9 +79,9 @@ const RegisterForm = () => {
           />
 
           <Input
-            label="شماره موبایل"
+            label={t("auth.register.form.phone")}
             type="tel"
-            placeholder="09*********"
+            placeholder={t("auth.register.form.phonePlaceholder")}
             icon={<FiPhone />}
             value={phone}
             onChange={(e) => {
@@ -88,7 +91,7 @@ const RegisterForm = () => {
           />
 
           <Input
-            label="رمز عبور"
+            label={t("auth.register.form.password")}
             type="password"
             placeholder="********"
             icon={<FiLock />}
@@ -100,7 +103,7 @@ const RegisterForm = () => {
           />
 
           <Input
-            label="تکرار رمز عبور"
+            label={t("auth.register.form.confirmPassword")}
             type="password"
             placeholder="********"
             icon={<FiLock />}
@@ -113,19 +116,19 @@ const RegisterForm = () => {
 
           <label className={styles.checkbox}>
             <input type="checkbox" required />
-            <span>قوانین و شرایط استفاده را می‌پذیرم.</span>
+            <span>{t("auth.register.form.terms")}</span>
           </label>
 
           {error && <p className={styles.errorMessage}>{error}</p>}
 
           <Button className={styles.button} type="submit" disabled={isLoading}>
-            {isLoading ? "در حال ثبت‌نام..." : "ثبت نام"}
+            {isLoading ? t("auth.register.form.submitting") : t("auth.register.form.submit")}
           </Button>
         </form>
 
         <p className={styles.loginText}>
-          قبلاً ثبت نام کرده‌اید؟
-          <a href="/login">ورود</a>
+          {t("auth.register.form.haveAccount")}
+          <Link to="/login">{t("auth.register.form.login")}</Link>
         </p>
       </div>
     </section>

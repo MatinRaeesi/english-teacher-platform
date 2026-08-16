@@ -1,3 +1,5 @@
+import SEO from "../../../components/SEO/SEO"
+
 import { useTranslation } from "react-i18next";
 import {
   FiMapPin,
@@ -39,6 +41,13 @@ export default function Contact() {
   const socialLinks = settings?.socialLinks || [];
 
   return (
+    <>  
+    <SEO
+        title="English Teacher | تماس با استاد ریحانه ناهیدیان"
+        description="روش‌های ارتباط با استاد ریحانه ناهیدیان و ثبت‌نام در دوره‌های زبان انگلیسی"
+        keywords="مسیرهای ارتباط با استاد زبان، ثبت‌نام در دوره‎های انگلیسی"
+      />
+
     <Reveal>
       <div className={styles.contactPage}>
         <section className={styles.hero}>
@@ -125,5 +134,6 @@ export default function Contact() {
         </div>
       </div>
     </Reveal>
+    </>
   );
 }

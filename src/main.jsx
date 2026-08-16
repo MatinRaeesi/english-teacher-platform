@@ -13,3 +13,9 @@ createRoot(document.getElementById("root")).render(
     </AuthProvider>
   </StrictMode>,
 );
+
+const initialLoader = document.getElementById("initial-loader");
+if (initialLoader) {
+  initialLoader.classList.add("fade-out");
+  setTimeout(() => initialLoader.remove(), 300);
+}

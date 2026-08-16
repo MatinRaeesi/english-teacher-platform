@@ -12,9 +12,165 @@
     />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>english-teacher-platform</title>
+
+    <style>
+      #initial-loader {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #ffffff;
+        z-index: 9999;
+      }
+
+      #initial-loader.fade-out {
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+      }
+
+      .book-loader {
+        position: relative;
+        width: 180px;
+        height: 160px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .book-loader svg {
+        width: 100px;
+        height: 100px;
+        overflow: visible;
+      }
+
+      .book-loader .line {
+        opacity: 0;
+        animation: line-write 3.2s ease-in-out infinite;
+      }
+
+      .book-loader .line-l1 { animation-delay: 0s; }
+      .book-loader .line-l2 { animation-delay: 0.25s; }
+      .book-loader .line-l3 { animation-delay: 0.5s; }
+      .book-loader .line-r1 { animation-delay: 0.75s; }
+      .book-loader .line-r2 { animation-delay: 1s; }
+      .book-loader .line-r3 { animation-delay: 1.25s; }
+
+      @keyframes line-write {
+        0% { opacity: 0; }
+        8% { opacity: 1; }
+        55% { opacity: 1; }
+        70% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+
+      .book-loader .letter {
+        position: absolute;
+        font-family: "Georgia", serif;
+        font-weight: 700;
+        font-size: 20px;
+        opacity: 0;
+        animation: letter-float 2.6s ease-in-out infinite;
+      }
+
+      .book-loader .letter-a {
+        top: 30px;
+        left: -6px;
+        animation-delay: 0s;
+        color: #4f46e5;
+      }
+
+      .book-loader .letter-b {
+        top: 55px;
+        right: -10px;
+        animation-delay: 0.6s;
+        color: #0891b2;
+      }
+
+      .book-loader .letter-c {
+        top: 10px;
+        right: 6px;
+        animation-delay: 1.2s;
+        color: #db2777;
+      }
+
+      .book-loader .letter-d {
+        top: 60px;
+        left: 4px;
+        animation-delay: 1.8s;
+        color: #ea580c;
+      }
+
+      @keyframes letter-float {
+        0% {
+          opacity: 0;
+          transform: translateY(10px) scale(0.7);
+        }
+        25% {
+          opacity: 1;
+          transform: translateY(-6px) scale(1);
+        }
+        65% {
+          opacity: 1;
+          transform: translateY(-22px) scale(1);
+        }
+        100% {
+          opacity: 0;
+          transform: translateY(-36px) scale(0.8);
+        }
+      }
+
+      .book-loader .loading-text {
+        position: absolute;
+        bottom: 4px;
+        font-family: "Vazirmatn", sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        color: #64748b;
+        letter-spacing: 0.5px;
+      }
+    </style>
   </head>
   <body>
     <div id="root"></div>
+
+    <div id="initial-loader">
+      <div class="book-loader">
+        <span class="letter letter-a">A</span>
+        <span class="letter letter-b">B</span>
+        <span class="letter letter-c">C</span>
+        <span class="letter letter-d">D</span>
+
+        <svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">
+          <line x1="60" y1="12" x2="60" y2="78" stroke="#4f46e5" stroke-width="2" />
+
+          <path
+            d="M60 14 C 40 10, 16 14, 8 20 L 8 72 C 16 66, 40 62, 60 66 Z"
+            fill="#ffffff"
+            stroke="#4f46e5"
+            stroke-width="2.5"
+          />
+          <path
+            d="M60 14 C 80 10, 104 14, 112 20 L 112 72 C 104 66, 80 62, 60 66 Z"
+            fill="#ffffff"
+            stroke="#4f46e5"
+            stroke-width="2.5"
+          />
+
+          <line class="line line-l1" x1="16" y1="28" x2="46" y2="25" stroke="#c4b5fd" stroke-width="2.2" />
+          <line class="line line-l2" x1="16" y1="38" x2="44" y2="35" stroke="#c4b5fd" stroke-width="2.2" />
+          <line class="line line-l3" x1="16" y1="48" x2="40" y2="45" stroke="#c4b5fd" stroke-width="2.2" />
+
+          <line class="line line-r1" x1="74" y1="25" x2="104" y2="28" stroke="#c4b5fd" stroke-width="2.2" />
+          <line class="line line-r2" x1="76" y1="35" x2="104" y2="38" stroke="#c4b5fd" stroke-width="2.2" />
+          <line class="line line-r3" x1="80" y1="45" x2="104" y2="48" stroke="#c4b5fd" stroke-width="2.2" />
+        </svg>
+
+        <span class="loading-text">در حال بارگذاری...</span>
+      </div>
+    </div>
+
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

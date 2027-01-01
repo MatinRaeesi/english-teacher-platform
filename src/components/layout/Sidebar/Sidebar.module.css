@@ -11,6 +11,7 @@
   display: flex;
   flex-direction: column;
   overflow-x: visible;
+  overflow-y: auto;
 
   border-left: 1px solid rgba(255, 255, 255, 0.08);
 
@@ -151,6 +152,10 @@
     z-index: 45;
 
     background: rgba(0, 0, 0, 0.5);
+
+    /* لمس پس‌زمینه صفحه‌ی پشت را اسکرول نکند */
+    overscroll-behavior: contain;
+    touch-action: none;
   }
 
   .sidebar {
@@ -160,7 +165,19 @@
     z-index: 50;
 
     width: 280px;
-    min-height: 100vh;
+    max-width: 85vw;
+
+    /* 100vh در موبایل زیر نوار آدرس مرورگر می‌رود؛ dvh ارتفاع واقعی را می‌دهد */
+    height: 100vh;
+    height: 100dvh;
+
+    /* مهم: min-height: 100vh قاعده‌ی بالا ارتفاع را از صفحه بزرگ‌تر نگه می‌داشت */
+    min-height: 0;
+
+    padding: 20px 22px calc(16px + env(safe-area-inset-bottom));
+
+    /* خود پنل اسکرول نمی‌شود؛ فقط لیست منو اسکرول می‌شود و دکمه‌ی خروج ثابت می‌ماند */
+    overflow: hidden;
 
     transform: translateX(100%);
     transition: transform 0.3s ease;
@@ -168,5 +185,32 @@
 
   .sidebar.open {
     transform: translateX(0);
+  }
+
+  .topRow {
+    flex-shrink: 0;
+    margin-bottom: 20px;
+  }
+
+  .brand h1 {
+    font-size: 1.5rem;
+  }
+
+  .menu {
+    flex: 1 1 auto;
+    min-height: 0;
+
+    gap: 8px;
+    padding: 4px 0 12px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .logout {
+    flex-shrink: 0;
+    margin-top: 8px;
   }
 }

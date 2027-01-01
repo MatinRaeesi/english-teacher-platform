@@ -3,6 +3,8 @@ import styles from "./Hero.module.css";
 
 import Button from "../../../../../components/ui/Button/Button";
 
+import TeacherImage from "../../../../../assets/images/teacherImage.jpg";
+
 const Hero = () => {
   const { t } = useTranslation();
 
@@ -32,7 +34,7 @@ const Hero = () => {
         <div className={styles.heroImageWrapper}>
           <div className={styles.heroImageCard}>
             <img
-              src="https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=1200"
+              src={TeacherImage}
               alt="Teacher"
               className={styles.heroImage}
             />

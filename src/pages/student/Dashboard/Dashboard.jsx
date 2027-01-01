@@ -1,3 +1,5 @@
+import SEO from "../../../components/SEO/SEO";
+
 import { useEffect, useState } from "react";
 import styles from "./Dashboard.module.css";
 
@@ -121,6 +123,11 @@ const Dashboard = () => {
 
   return (
     <div className={styles.dashboard}>
+
+      <SEO
+        title="داشبورد دانشجو"
+      />
+
       <section className={styles.header}>
         <h1>داشبورد دانشجو</h1>
         <p>مسیر یادگیری زبانت را ادامه بده 🚀</p>

@@ -103,9 +103,11 @@ export default function Students() {
                       <span className={styles.studentName}>{s.fullName}</span>
                     </div>
                   </td>
-                  <td>{s.email}</td>
-                  <td>{new Date(s.createdAt).toLocaleDateString("fa-IR")}</td>
-                  <td>
+                  <td data-label="ایمیل">{s.email}</td>
+                  <td data-label="تاریخ عضویت">
+                    {new Date(s.createdAt).toLocaleDateString("fa-IR")}
+                  </td>
+                  <td className={styles.actionsCell}>
                     <Button variant="secondary" onClick={() => handleMessage(s)}>
                       ارسال پیام
                     </Button>

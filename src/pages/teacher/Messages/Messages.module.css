@@ -3,19 +3,27 @@
   flex-direction: column;
   gap: 24px;
   height: 100%;
+  min-width: 0;
+  width: 100%;
+  overflow: hidden;
 }
 
 .layout {
   display: grid;
-  grid-template-columns: 300px 1fr;
+  grid-template-columns: 300px minmax(0, 1fr);
   gap: 20px;
   height: 620px;
+  min-height: 0;
+  min-width: 0;
+  width: 100%;
 }
 
 @media (max-width: 800px) {
   .layout {
-    grid-template-columns: 1fr;
-    height: auto;
+    grid-template-columns: minmax(0, 1fr);
+    height: 75dvh;
+    min-height: 400px;
+    gap: 0;
   }
 }
 
@@ -24,6 +32,8 @@
   flex-direction: column;
   padding: 0;
   overflow: hidden;
+  min-width: 0;
+  min-height: 0;
 }
 
 .searchBox {
@@ -44,6 +54,7 @@
 .searchInput {
   width: 100%;
   height: 38px;
+  box-sizing: border-box;
   border-radius: 10px;
   border: 1px solid var(--border-color);
   background: var(--background);
@@ -63,6 +74,7 @@
   gap: 4px;
   padding: 8px;
   overflow-y: auto;
+  min-height: 0;
 }
 
 .conversationItem {
@@ -76,6 +88,8 @@
   cursor: pointer;
   text-align: right;
   width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 .conversationItem:hover {
@@ -97,6 +111,9 @@
   font-size: 14px;
   font-weight: 500;
   color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .lastMessage {
@@ -112,6 +129,9 @@
   display: flex;
   flex-direction: column;
   padding: 0;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
 }
 
 .chatHeader {
@@ -120,17 +140,23 @@
   gap: 10px;
   padding: 16px 20px;
   border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+  min-width: 0;
 }
 
 .chatHeaderInfo {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .chatHeaderName {
   font-weight: 600;
   color: var(--text);
   font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .chatHeaderRole {
@@ -140,11 +166,15 @@
 
 .chatBody {
   flex: 1;
+  min-height: 0;
+  min-width: 0;
   overflow-y: auto;
+  overflow-x: hidden;
   padding: 20px;
   display: flex;
   flex-direction: column;
   gap: 10px;
+  box-sizing: border-box;
 }
 
 .noMessagesYet {
@@ -164,9 +194,26 @@
 
 .bubble {
   max-width: 70%;
+  min-width: 0;
   padding: 10px 14px;
   border-radius: 14px;
   font-size: 14px;
+  line-height: 1.7;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  white-space: pre-wrap;
+}
+
+.bubble p {
+  margin: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.bubble a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .bubbleOther {
@@ -193,11 +240,16 @@
   gap: 12px;
   padding: 16px 20px;
   border-top: 1px solid var(--border-color);
+  flex-shrink: 0;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 .chatInput input,
 .chatInput > *:first-child {
   flex: 1;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 .noConversation {
@@ -220,6 +272,7 @@
 .archiveSearchRow {
   position: relative;
   margin-bottom: 16px;
+  min-width: 0;
 }
 
 .archiveSearchIcon {
@@ -234,6 +287,7 @@
 .archiveSearchInput {
   width: 100%;
   height: 44px;
+  box-sizing: border-box;
   border-radius: 10px;
   border: 1px solid var(--border-color);
   background: var(--background);
@@ -253,6 +307,7 @@
   gap: 4px;
   max-height: 320px;
   overflow-y: auto;
+  min-width: 0;
 }
 
 .studentPickItem {
@@ -266,6 +321,8 @@
   cursor: pointer;
   text-align: right;
   width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 .studentPickItem:hover {
@@ -277,11 +334,15 @@
   display: flex;
   flex-direction: column;
   min-width: 0;
+  overflow: hidden;
 }
 
 .studentEmail {
   font-size: 12px;
   color: var(--gray);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .plusIcon {
@@ -297,4 +358,44 @@
   padding: 4px 8px;
   border-radius: 999px;
   flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .messagesPage {
+    gap: 12px;
+  }
+
+  .layout {
+    height: 75dvh;
+    min-height: 350px;
+  }
+
+  .chatHeader {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .chatBody {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .bubble {
+    max-width: 88%;
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .chatInput {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .conversationItem {
+    padding: 10px;
+  }
+
+  .studentPickItem {
+    padding: 10px;
+  }
 }

@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { NavLink } from "react-router-dom";
 
 import {
@@ -22,6 +23,18 @@ import styles from "./Sidebar.module.css";
 const Sidebar = ({ isOpen, onClose }) => {
   const { user, logout } = useAuth();
 
+  // وقتی منوی موبایل باز است، صفحه‌ی پشت آن اسکرول نشود
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [isOpen]);
+
   const studentItems = [
     { title: "داشبورد", path: "/student/dashboard", icon: <FiHome /> },
     { title: "دوره های من", path: "/student/courses", icon: <FiBookOpen /> },
@@ -33,18 +46,18 @@ const Sidebar = ({ isOpen, onClose }) => {
     { title: "تنظیمات", path: "/student/settings", icon: <FiSettings /> },
   ];
 
-const teacherItems = [
-  { title: "داشبورد", path: "/teacher/dashboard", icon: <FiHome /> },
-  { title: "دانشجویان", path: "/teacher/students", icon: <FiUsers /> },
-  { title: "دوره های من", path: "/teacher/courses", icon: <FiBookOpen /> },
-  { title: "برنامه کلاس‌ها", path: "/teacher/schedule", icon: <FiCalendar /> },
-  { title: "تکالیف", path: "/teacher/assignments", icon: <FiFileText /> },
-  { title: "پیام ها", path: "/teacher/messages", icon: <FiMessageCircle /> },
-  { title: "فایل ها", path: "/teacher/uploads", icon: <FiUpload /> },
-  { title: "منابع", path: "/teacher/resources", icon: <FiUpload /> },
-  { title: "پروفایل", path: "/teacher/profile", icon: <FiUser /> },
-  { title: "تنظیمات", path: "/teacher/settings", icon: <FiSettings /> },
-];
+  const teacherItems = [
+    { title: "داشبورد", path: "/teacher/dashboard", icon: <FiHome /> },
+    { title: "دانشجویان", path: "/teacher/students", icon: <FiUsers /> },
+    { title: "دوره های من", path: "/teacher/courses", icon: <FiBookOpen /> },
+    { title: "برنامه کلاس‌ها", path: "/teacher/schedule", icon: <FiCalendar /> },
+    { title: "تکالیف", path: "/teacher/assignments", icon: <FiFileText /> },
+    { title: "پیام ها", path: "/teacher/messages", icon: <FiMessageCircle /> },
+    { title: "فایل ها", path: "/teacher/uploads", icon: <FiUpload /> },
+    { title: "منابع", path: "/teacher/resources", icon: <FiUpload /> },
+    { title: "پروفایل", path: "/teacher/profile", icon: <FiUser /> },
+    { title: "تنظیمات", path: "/teacher/settings", icon: <FiSettings /> },
+  ];
 
   const adminItems = [
     { title: "داشبورد", path: "/admin/dashboard", icon: <FiHome /> },
@@ -70,7 +83,7 @@ const teacherItems = [
     admin: "ادمین",
   }[user?.role] || "کاربر";
 
-return (
+  return (
     <>
       {isOpen && <div className={styles.overlay} onClick={onClose} />}
 

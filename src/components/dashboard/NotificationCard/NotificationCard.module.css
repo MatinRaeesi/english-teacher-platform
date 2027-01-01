@@ -3,14 +3,18 @@
   align-items: flex-start;
   gap: 12px;
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
   padding: 14px 16px;
   border: none;
-  background: transparent;
   border-bottom: 1px solid var(--border-color, #e2e8f0);
+  background: transparent;
   text-align: right;
   cursor: pointer;
   transition: background 0.2s ease;
   position: relative;
+  overflow: hidden;
 }
 
 .card:hover {
@@ -21,8 +25,9 @@
   background: rgba(79, 70, 229, 0.05);
 }
 
+/* آیکون نوتیفیکیشن */
 .icon {
-  flex-shrink: 0;
+  flex: 0 0 34px;
   width: 34px;
   height: 34px;
   border-radius: 50%;
@@ -32,6 +37,7 @@
   font-size: 15px;
 }
 
+/* انواع نوتیفیکیشن */
 .typeMessage {
   background: rgba(8, 145, 178, 0.12);
   color: #0891b2;
@@ -52,34 +58,46 @@
   color: #ea580c;
 }
 
+/* محتوای نوتیفیکیشن */
 .content {
-  flex: 1;
+  flex: 1 1 0;
   min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .title {
   font-size: 13px;
   font-weight: 600;
   color: var(--text);
-  margin: 0 0 3px;
+  margin: 0 0 4px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  word-break: normal;
 }
 
 .message {
   font-size: 12px;
   color: var(--gray);
-  margin: 0 0 5px;
+  margin: 0 0 6px;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  line-height: 1.5;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  line-height: 1.6;
 }
 
 .time {
+  display: block;
   font-size: 11px;
   color: var(--gray);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
+/* نشان خوانده‌نشده */
 .dot {
   position: absolute;
   top: 16px;
@@ -88,4 +106,40 @@
   height: 8px;
   border-radius: 50%;
   background: var(--primary);
+  flex-shrink: 0;
+}
+
+/* تنظیمات موبایل */
+@media (max-width: 600px) {
+  .card {
+    gap: 10px;
+    padding: 12px 12px;
+  }
+
+  .icon {
+    flex-basis: 32px;
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+
+  .title {
+    font-size: 12px;
+  }
+
+  .message {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .time {
+    font-size: 10px;
+  }
+
+  .dot {
+    top: 13px;
+    left: 10px;
+    width: 7px;
+    height: 7px;
+  }
 }

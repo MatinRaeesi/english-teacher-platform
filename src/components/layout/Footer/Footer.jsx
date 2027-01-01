@@ -87,10 +87,10 @@ const Footer = () => {
             </h3>
 
             <div className={styles.footerSocialIcons}>
-              <a href="#" className={styles.socialInstagram}>
+              <a href="https://www.instagram.com/ri.na.pic" className={styles.socialInstagram}>
                 <FiInstagram />
               </a>
-              <a href="#" className={styles.socialTelegram}>
+              <a href="https://t.me/EnglishwithRiiRii" className={styles.socialTelegram}>
                 <FiSend />
               </a>
               <a href="#" className={styles.socialWhatsapp}>

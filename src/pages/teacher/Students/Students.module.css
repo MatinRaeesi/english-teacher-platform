@@ -32,7 +32,7 @@
   max-width: 380px;
 }
 
-/* --- جدول --- */
+/* --- جدول (دسکتاپ و تبلت) --- */
 
 .tableCard {
   padding: 0;
@@ -91,7 +91,7 @@
   color: var(--gray);
 }
 
-/* --- ریسپانسیو --- */
+/* --- موبایل: هر دانشجو یک کارت --- */
 
 @media (max-width: 640px) {
   .filtersCard {
@@ -102,9 +102,71 @@
     max-width: 100%;
   }
 
-  .table th,
+  .tableCard {
+    overflow-x: visible;
+  }
+
+  .table {
+    min-width: 0;
+  }
+
+  /* سربرگ ستون‌ها دیده نشود (برای صفحه‌خوان‌ها در دسترس می‌ماند) */
+  .table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .table,
+  .table tbody,
+  .table tr,
   .table td {
-    padding: 12px 14px;
+    display: block;
+    width: 100%;
+  }
+
+  .table tbody tr {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .table tbody tr:last-child {
+    border-bottom: none;
+  }
+
+  .table td {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding: 6px 0;
+    border-bottom: none;
     font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+
+  /* برچسب هر مقدار، از data-label خوانده می‌شود */
+  .table td[data-label]::before {
+    content: attr(data-label);
+    flex-shrink: 0;
+    font-size: 12px;
+    color: var(--gray);
+  }
+
+  /* خط نام دانشجو بالای کارت */
+  .table td:first-child {
+    padding-bottom: 10px;
+  }
+
+  .actionsCell {
+    padding-top: 10px;
+  }
+
+  .actionsCell > * {
+    width: 100%;
   }
 }

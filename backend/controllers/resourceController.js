@@ -1,6 +1,8 @@
 const Resource = require("../models/Resource");
 const { translateText } = require("../services/translateService");
 const { convertToWebp } = require("../utils/imageHelper");
+const fs = require("fs");
+const path = require("path");
 
 const generateSlug = (text) => {
   return text
@@ -22,12 +24,25 @@ const getUniqueSlug = async (baseSlug) => {
 };
 
 // GET /api/resources
+
 const getResources = async (req, res) => {
-  const resources = await Resource.find()
-    .select("title titleEn slug image shortDescription shortDescriptionEn createdBy createdAt")
-    .sort({ createdAt: -1 });
-  res.json(resources);
+  try {
+    const resources = await Resource.find()
+      .select(
+        "title titleEn slug image shortDescription shortDescriptionEn createdBy createdAt audioFiles"
+      )
+      .sort({ createdAt: -1 });
+
+    return res.json(resources);
+  } catch (error) {
+    console.error("Get resources error:", error);
+
+    return res.status(500).json({
+      message: "دریافت منابع ناموفق بود",
+    });
+  }
 };
+
 
 // GET /api/resources/:slug
 const getResourceBySlug = async (req, res) => {
@@ -130,6 +145,17 @@ const deleteResource = async (req, res) => {
   if (req.user.role === "teacher" && String(resource.createdBy) !== String(req.user._id)) {
     return res.status(403).json({ message: "اجازه حذف این منبع را ندارید" });
   }
+
+  const audioDir = path.join(__dirname, "..", "uploads", "audio");
+
+for (const audio of resource.audioFiles || []) {
+  const filename = path.basename(audio.filename);
+  const filePath = path.join(audioDir, filename);
+
+  if (fs.existsSync(filePath)) {
+    fs.unlinkSync(filePath);
+  }
+}
 
   await resource.deleteOne();
   res.json({ message: "منبع آموزشی حذف شد" });

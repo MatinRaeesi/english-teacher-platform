@@ -1,8 +1,11 @@
 import { useTranslation } from "react-i18next";
 import styles from "./Teacher.module.css";
+import { Link } from "react-router-dom";
 
 import Button from "../../../../../components/ui/Button/Button";
 import { FiUsers, FiAward, FiBookOpen } from "react-icons/fi";
+
+import teacherImage2 from "../../../../../assets/images/teacherImage2.jpg";
 
 const Teacher = () => {
   const { t } = useTranslation();
@@ -14,14 +17,14 @@ const Teacher = () => {
           <div className={styles.teacherFloatingCardOne}>
             <FiUsers />
             <div>
-              <strong>+500</strong>
+              <strong>+20</strong>
               <span>{t("home.teacher.activeStudents")}</span>
             </div>
           </div>
 
           <div className={styles.teacherImageCard}>
             <img
-              src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200"
+              src={teacherImage2}
               alt="Teacher"
               className={styles.teacherImage}
             />
@@ -50,7 +53,7 @@ const Teacher = () => {
             <div className={styles.teacherStatBox}>
               <FiUsers />
               <div>
-                <strong>500+</strong>
+                <strong>100+</strong>
                 <span>{t("home.teacher.studentsStat")}</span>
               </div>
             </div>
@@ -65,7 +68,9 @@ const Teacher = () => {
           </div>
 
           <div className={styles.teacherButtons}>
+            <Link to="/courses">
             <Button>{t("home.teacher.coursesButton")}</Button>
+            </Link>
           </div>
         </div>
       </div>

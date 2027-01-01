@@ -1,0 +1,296 @@
+
+.audioManager {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  background: var(--card-bg);
+  color: var(--text-primary);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.headingIcon,
+.fileIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #4f46e5;
+  background: rgba(79, 70, 229, 0.1);
+  border-radius: 12px;
+}
+
+.headingIcon {
+  width: 45px;
+  height: 45px;
+  font-size: 21px;
+}
+
+.headerText {
+  flex: 1;
+  min-width: 0;
+}
+
+.header h3 {
+  margin: 0 0 5px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.header p {
+  margin: 0;
+  color: #89919e;
+  font-size: 12px;
+}
+
+.totalCount {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: rgba(79, 70, 229, 0.09);
+  color: #4f46e5;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.uploadBox {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  padding: 25px 15px;
+  border: 2px dashed rgba(79, 70, 229, 0.3);
+  border-radius: 15px;
+  background: rgba(79, 70, 229, 0.035);
+  text-align: center;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.uploadIcon {
+  color: #4f46e5;
+  font-size: 27px;
+}
+
+.uploadBox strong {
+  font-size: 14px;
+}
+
+.uploadBox > span {
+  color: #9299a5;
+  font-size: 12px;
+}
+
+.chooseButton,
+.uploadButton {
+  border: none;
+  border-radius: 9px;
+  padding: 10px 18px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.chooseButton {
+  color: #4f46e5;
+  background: rgba(79, 70, 229, 0.11);
+}
+
+.chooseButton:hover {
+  background: rgba(79, 70, 229, 0.18);
+}
+
+.uploadButton {
+  color: #fff;
+  background: #4f46e5;
+}
+
+.uploadButton:hover {
+  background: #4338ca;
+}
+
+.uploadButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.selectedInfo {
+  color: #4f46e5;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.error {
+  margin: 12px 0;
+  padding: 11px 13px;
+  border-radius: 9px;
+  color: #dc2626;
+  background: #fef2f2;
+  font-size: 12px;
+}
+
+.audioList {
+  margin-top: 22px;
+}
+
+.listHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.listHeader strong {
+  font-size: 13px;
+}
+
+.listHeader span {
+  color: #4f46e5;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.empty {
+  padding: 22px 12px;
+  border: 1px solid #edf0f3;
+  border-radius: 12px;
+  color: #9299a5;
+  background: #fafbfc;
+  font-size: 12px;
+  text-align: center;
+}
+
+.audioItem {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 10px;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--card-bg);
+}
+
+.audioInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 130px;
+}
+
+.fileIcon {
+  width: 38px;
+  height: 38px;
+  font-size: 17px;
+}
+
+.fileText {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.fileText strong {
+  overflow: hidden;
+  max-width: 190px;
+  color: var(--text-primary);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fileText span {
+  color: #9299a5;
+  font-size: 11px;
+}
+
+.audioPlayer {
+  width: 230px;
+  max-width: 100%;
+  height: 36px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  color: #4f46e5;
+  background: rgba(79, 70, 229, 0.08);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.actions button:hover {
+  background: rgba(79, 70, 229, 0.17);
+}
+
+.actions button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.actions .deleteButton {
+  color: #dc5353;
+  background: rgba(220, 83, 83, 0.08);
+}
+
+.actions .deleteButton:hover {
+  background: rgba(220, 83, 83, 0.16);
+}
+
+.busyText {
+  width: 100%;
+  color: #4f46e5;
+  font-size: 11px;
+}
+
+@media (max-width: 600px) {
+  .audioManager {
+    padding: 13px;
+  }
+
+  .header {
+    flex-wrap: wrap;
+  }
+
+  .audioItem {
+    align-items: flex-start;
+  }
+
+  .audioPlayer {
+    width: 100%;
+    order: 3;
+  }
+
+  .actions {
+    margin-right: auto;
+  }
+
+  .fileText strong {
+    max-width: 150px;
+  }
+}

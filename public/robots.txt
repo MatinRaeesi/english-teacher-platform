@@ -5,4 +5,4 @@ Disallow: /student/
 Disallow: /teacher/
 Disallow: /admin/
 
-Sitemap: https://yourdomain.com/sitemap.xml
+Sitemap: https://ririacademy.ir/sitemap.xml

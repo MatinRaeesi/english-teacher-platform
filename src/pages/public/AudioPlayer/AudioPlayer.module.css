@@ -1,0 +1,119 @@
+.audioSection {
+  margin-top: 35px;
+  padding: 25px;
+  border: 1px solid var(--border-color);
+  border-radius: 22px;
+  background: var(--white);
+  box-shadow: 0 8px 28px var(--shadow-color);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 22px;
+}
+
+.headerIcon,
+.musicIcon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--primary);
+  background: rgba(79, 70, 229, 0.1);
+  border-radius: 13px;
+}
+
+.headerIcon {
+  width: 48px;
+  height: 48px;
+  font-size: 22px;
+}
+
+.sectionHeader h2 {
+  color: var(--text);
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+}
+
+.sectionHeader p {
+  color: var(--gray);
+  font-size: 0.85rem;
+}
+
+.audioList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.audioCard {
+  padding: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  background: var(--background);
+}
+
+.audioTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  min-width: 0;
+}
+
+.musicIcon {
+  width: 38px;
+  height: 38px;
+  font-size: 17px;
+}
+
+.audioTitle strong {
+  flex: 1;
+  min-width: 0;
+  color: var(--text);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.downloadButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+  padding: 8px 12px;
+  color: var(--primary);
+  background: rgba(79, 70, 229, 0.1);
+  border-radius: 9px;
+  font-size: 0.8rem;
+  transition: 0.2s;
+}
+
+.downloadButton:hover {
+  color: white;
+  background: var(--primary);
+}
+
+.player {
+  display: block;
+  width: 100%;
+  height: 42px;
+}
+
+@media (max-width: 500px) {
+  .audioSection {
+    padding: 16px;
+  }
+
+  .audioTitle {
+    flex-wrap: wrap;
+  }
+
+  .audioTitle strong {
+    flex-basis: calc(100% - 55px);
+  }
+
+  .downloadButton {
+    margin-right: auto;
+  }
+}

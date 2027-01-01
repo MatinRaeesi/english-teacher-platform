@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import styles from "./Hero.module.css";
 import { motion } from "framer-motion";
+import TeacherImage from "../../../../../assets/images/aboutTeacher.jpg";
 
 const Hero = () => {
   const { t } = useTranslation();
@@ -54,7 +55,7 @@ const Hero = () => {
         >
           <div className={styles.aboutHeroImageCard}>
             <motion.img
-              src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200"
+              src={TeacherImage}
               alt="Teacher"
               className={styles.aboutHeroImage}
             />

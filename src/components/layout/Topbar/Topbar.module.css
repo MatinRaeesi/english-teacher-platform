@@ -212,6 +212,6 @@
 @media (max-width: 480px) {
   .dropdown {
     width: 280px;
-    left: -70px;
+    /* left: -70px; */
   }
 }

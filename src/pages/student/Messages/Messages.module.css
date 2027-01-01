@@ -3,6 +3,9 @@
   flex-direction: column;
   gap: 20px;
   height: 100%;
+  min-width: 0;
+  width: 100%;
+  overflow: hidden;
 }
 
 .errorMsg {
@@ -17,15 +20,20 @@
 
 .layout {
   display: grid;
-  grid-template-columns: 300px 1fr;
+  grid-template-columns: 300px minmax(0, 1fr);
   gap: 20px;
   height: 620px;
+  min-height: 0;
+  min-width: 0;
+  width: 100%;
 }
 
 @media (max-width: 800px) {
   .layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     height: 70vh;
+    min-height: 400px;
+    gap: 0;
   }
 
   .hiddenOnMobile {
@@ -38,6 +46,7 @@
   flex-direction: column;
   padding: 0;
   overflow: hidden;
+  min-width: 0;
 }
 
 .searchBox {
@@ -58,6 +67,7 @@
 .searchInput {
   width: 100%;
   height: 38px;
+  box-sizing: border-box;
   border-radius: 10px;
   border: 1px solid var(--border-color);
   background: var(--background);
@@ -77,6 +87,7 @@
   gap: 4px;
   padding: 8px;
   overflow-y: auto;
+  min-height: 0;
 }
 
 .conversationItem {
@@ -90,6 +101,8 @@
   cursor: pointer;
   text-align: right;
   width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
 }
 
 .conversationItem:hover {
@@ -112,6 +125,9 @@
   font-size: 14px;
   font-weight: 600;
   color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .roleTag {
@@ -135,6 +151,9 @@
   display: flex;
   flex-direction: column;
   padding: 0;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
 }
 
 .chatHeader {
@@ -143,10 +162,13 @@
   gap: 12px;
   padding: 16px 20px;
   border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+  min-width: 0;
 }
 
 .backButton {
   display: none;
+  flex-shrink: 0;
   border: none;
   background: var(--background);
   color: var(--text);
@@ -168,12 +190,16 @@
 .chatHeaderInfo {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .chatHeaderName {
   font-weight: 600;
   color: var(--text);
   font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .chatHeaderRole {
@@ -183,11 +209,15 @@
 
 .chatBody {
   flex: 1;
+  min-height: 0;
+  min-width: 0;
   overflow-y: auto;
+  overflow-x: hidden;
   padding: 20px;
   display: flex;
   flex-direction: column;
   gap: 12px;
+  box-sizing: border-box;
 }
 
 .noMessagesYet {
@@ -210,6 +240,8 @@
   display: flex;
   align-items: flex-end;
   gap: 8px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .bubbleRowSelf {
@@ -222,13 +254,26 @@
 
 .bubble {
   max-width: 70%;
+  min-width: 0;
   padding: 10px 14px;
   border-radius: 16px;
   font-size: 14px;
+  line-height: 1.7;
+  box-sizing: border-box;  /* جلوگیری از بیرون‌زدن متن‌های طولانی */
+  overflow-wrap: anywhere;
+  word-break: normal;
+  white-space: pre-wrap;
 }
 
 .bubble p {
   margin: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.bubble a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .bubbleOther {
@@ -255,13 +300,53 @@
   gap: 12px;
   padding: 16px 20px;
   border-top: 1px solid var(--border-color);
+  flex-shrink: 0;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 .chatInput > *:first-child {
   flex: 1;
+  min-width: 0;
 }
 
 .noConversation {
   padding: 24px;
   color: var(--gray);
+}
+
+@media (max-width: 600px) {
+  .messagesPage {
+    gap: 12px;
+  }
+
+  .layout {
+    height: 75dvh;
+    min-height: 350px;
+  }
+
+  .chatHeader {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .chatBody {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .bubble {
+    max-width: 88%;
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .chatInput {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .conversationItem {
+    padding: 10px;
+  }
 }

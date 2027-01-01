@@ -5,9 +5,15 @@ import { FiUsers, FiBookOpen, FiCalendar, FiInfo } from "react-icons/fi";
 const BACKEND_URL = import.meta.env.VITE_API_URL?.replace("/api", "") || "http://localhost:5000";
 
 const levelColors = {
-  Beginner: "green",
-  Intermediate: "orange",
-  Advanced: "primary",
+  Teens: "green",
+  Kids: "orange",
+  Free_discussion: "primary",
+  Advanced: "orange",
+  Upper_intermediate: "orange",
+  Intermediate: "primary",
+  Pre_intermediate: "green",
+  Elementary: "orange",
+  Starter: "green",
 };
 
 const TeacherCourseCard = ({ title, level, image, description, studentsCount, lessonsCount, schedule, status }) => {

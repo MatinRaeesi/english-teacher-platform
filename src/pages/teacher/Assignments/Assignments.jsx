@@ -32,9 +32,15 @@ import styles from "./Assignments.module.css";
 
 const levelOptions = [
   { value: "", label: "همه سطوح" },
-  { value: "Beginner", label: "Beginner" },
-  { value: "Intermediate", label: "Intermediate" },
+  { value: "Starter", label: "Starter" },
+  { value: "Elementary", label: "Elementary" },
+  { value: "Pre intermediate", label: "Pre intermediate" },
+  { value: "Intermediate", label: "Intermediate  " },
+  { value: "Upper intermediate", label: "Upper intermediate" },
   { value: "Advanced", label: "Advanced" },
+  { value: "Free discussion", label: "Free discussion" },
+  { value: "Kids", label: "Kids" },
+  { value: "Teens", label: "Teens" },
 ];
 
 const levelColors = {
@@ -90,7 +96,7 @@ export default function Assignments() {
   }, [user.token]);
 
   const filtered = assignments.filter(
-    (a) => !levelFilter || a.level === levelFilter
+    (a) => !levelFilter || a.level === levelFilter,
   );
 
   const selectedCourse = courses.find((c) => c._id === form.course);
@@ -109,7 +115,7 @@ export default function Assignments() {
           level: form.level || undefined,
           assignedTo: form.assignTarget === "specific" ? form.assignedTo : null,
         },
-        user.token
+        user.token,
       );
       setForm({
         title: "",
@@ -192,7 +198,9 @@ export default function Assignments() {
                 </div>
 
                 {a.level && (
-                  <Badge className={styles[levelColors[a.level]]}>{a.level}</Badge>
+                  <Badge className={styles[levelColors[a.level]]}>
+                    {a.level}
+                  </Badge>
                 )}
               </div>
 
@@ -217,7 +225,9 @@ export default function Assignments() {
 
               <button
                 className={styles.viewSubmissionsBtn}
-                onClick={() => navigate(`/teacher/assignments/${a._id}/submissions`)}
+                onClick={() =>
+                  navigate(`/teacher/assignments/${a._id}/submissions`)
+                }
               >
                 <FiEye />
                 مشاهده تکالیف ارسالی
@@ -261,9 +271,15 @@ export default function Assignments() {
               onChange={(e) => setForm({ ...form, level: e.target.value })}
               options={[
                 { value: "", label: "پیش‌فرض دوره" },
-                { value: "Beginner", label: "Beginner" },
-                { value: "Intermediate", label: "Intermediate" },
+                { value: "Starter", label: "Starter" },
+                { value: "Elementary", label: "Elementary" },
+                { value: "Pre intermediate", label: "Pre intermediate" },
+                { value: "Intermediate  ", label: "Intermediate  " },
+                { value: "Upper intermediate", label: "Upper intermediate" },
                 { value: "Advanced", label: "Advanced" },
+                { value: "Free discussion", label: "Free discussion" },
+                { value: "Kids", label: "Kids" },
+                { value: "Teens", label: "Teens" },
               ]}
             />
           </div>
@@ -273,15 +289,21 @@ export default function Assignments() {
             <div className={styles.targetToggle}>
               <button
                 type="button"
-                className={form.assignTarget === "all" ? styles.targetActive : ""}
-                onClick={() => setForm({ ...form, assignTarget: "all", assignedTo: "" })}
+                className={
+                  form.assignTarget === "all" ? styles.targetActive : ""
+                }
+                onClick={() =>
+                  setForm({ ...form, assignTarget: "all", assignedTo: "" })
+                }
               >
                 <FiUsers />
                 همه دانشجویان دوره
               </button>
               <button
                 type="button"
-                className={form.assignTarget === "specific" ? styles.targetActive : ""}
+                className={
+                  form.assignTarget === "specific" ? styles.targetActive : ""
+                }
                 onClick={() => setForm({ ...form, assignTarget: "specific" })}
               >
                 <FiUser />
@@ -295,7 +317,9 @@ export default function Assignments() {
               <label>انتخاب دانشجو</label>
               <Select
                 value={form.assignedTo}
-                onChange={(e) => setForm({ ...form, assignedTo: e.target.value })}
+                onChange={(e) =>
+                  setForm({ ...form, assignedTo: e.target.value })
+                }
                 options={[
                   { value: "", label: "انتخاب دانشجو" },
                   ...(selectedCourse?.students || []).map((s) => ({
@@ -327,7 +351,11 @@ export default function Assignments() {
             <Button variant="secondary" onClick={() => setIsModalOpen(false)}>
               انصراف
             </Button>
-            <Button variant="primary" onClick={handleCreate} disabled={isSubmitting}>
+            <Button
+              variant="primary"
+              onClick={handleCreate}
+              disabled={isSubmitting}
+            >
               {isSubmitting ? "در حال ایجاد..." : "ایجاد تکلیف"}
             </Button>
           </div>
@@ -376,11 +404,15 @@ export default function Assignments() {
                 <div className={styles.archiveInfo}>
                   <h4>{a.title}</h4>
                   <span>{a.course}</span>
-                  <span>مهلت اصلی: {new Date(a.dueDate).toLocaleDateString("fa-IR")}</span>
+                  <span>
+                    مهلت اصلی: {new Date(a.dueDate).toLocaleDateString("fa-IR")}
+                  </span>
                 </div>
 
                 {a.level && (
-                  <Badge className={styles[levelColors[a.level]]}>{a.level}</Badge>
+                  <Badge className={styles[levelColors[a.level]]}>
+                    {a.level}
+                  </Badge>
                 )}
               </div>
             ))}

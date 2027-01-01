@@ -1,3 +1,5 @@
+import SEO from "../../../components/SEO/SEO";
+
 import { useEffect, useState } from "react";
 import PageHeader from "../../../components/dashboard/PageHeader/PageHeader";
 import StatCard from "../../../components/dashboard/StatCard/StatCard";
@@ -76,6 +78,11 @@ export default function Dashboard() {
 
   return (
     <div className={styles.dashboardPage}>
+
+      <SEO
+        title="داشبورد دانشجو"
+      />
+
       <PageHeader
         title={`سلام، ${user?.fullName || "ادمین"} 👋`}
         subtitle="نمای کلی از وضعیت پلتفرم"
